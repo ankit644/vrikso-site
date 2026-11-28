@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import Logo from "./logo";
 import { HOME } from "@/lib/content/home";
@@ -16,6 +16,15 @@ const NAV = [
 export default function SiteHeader() {
   const c = HOME;
   const [open, setOpen] = useState(false);
+
+  // The open menu owns the screen: lock the page behind it so scrolling moves
+  // the menu's own list, not the content underneath.
+  useEffect(() => {
+    document.body.style.overflow = open ? "hidden" : "";
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [open]);
 
   return (
     <header className="sticky top-0 z-40 px-3 pt-3 sm:px-4">
@@ -137,10 +146,15 @@ export default function SiteHeader() {
         </div>
       </div>
 
-      {/* mobile menu panel */}
+      {/* mobile menu panel — capped to the space under the header bar and
+          scrollable inside, so the last buttons are always reachable: a fixed
+          34rem cap clipped "Start free" once the Jewellery entry made the list
+          taller than a phone screen. */}
       <div
-        className={`mx-auto mt-2 max-w-6xl overflow-hidden rounded-[1.6rem] border-white/70 bg-paper-3/95 shadow-[var(--shadow-md)] backdrop-blur-xl transition-[max-height,opacity] duration-300 ease-out md:hidden ${
-          open ? "max-h-[34rem] border opacity-100" : "max-h-0 opacity-0"
+        className={`mx-auto mt-2 max-w-6xl rounded-[1.6rem] border-white/70 bg-paper-3/95 shadow-[var(--shadow-md)] backdrop-blur-xl transition-[max-height,opacity] duration-300 ease-out md:hidden ${
+          open
+            ? "max-h-[calc(100dvh-6.5rem)] overflow-y-auto border opacity-100"
+            : "max-h-0 overflow-hidden opacity-0"
         }`}
       >
         <nav className="flex flex-col gap-1 px-4 py-3">

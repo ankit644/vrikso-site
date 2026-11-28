@@ -59,7 +59,7 @@ ${PLANS.map((p) =>
     : `- ${p.name} — ₹0 forever: ${p.pitch}`,
 ).join("\n")}
 
-Same plans and prices for all three products (Distribution, Billing, Restaurant — Business is per outlet for restaurants); only the features differ:
+Same plans and prices for all four products (Distribution, Billing, Restaurant, Jewellery — Business is per outlet for restaurants and per showroom for jewellery); only the features differ:
 
 ${PRICING_VERTICALS.map(
   (v) =>

@@ -322,6 +322,15 @@ body {
 .floaty { animation: floaty 7s ease-in-out infinite; }
 .floaty-slow { animation: floaty 9s ease-in-out infinite; }
 
+/* Countdown digit tick. The tile is keyed on its own digit, so React swaps the
+   node when the number changes and this replays — one short lift per change,
+   no flip rig, nothing running when the clock is still. */
+@keyframes tile-in {
+  from { transform: translateY(-42%); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+.tile-tick { animation: tile-in 260ms cubic-bezier(0.22, 1, 0.36, 1); }
+
 /* marquee for trust strip */
 @keyframes marquee {
   from { transform: translateX(0); }
@@ -413,6 +422,8 @@ textarea.field-input { min-height: 8rem; resize: vertical; }
   .rise { animation: none; }
   .reveal { opacity: 1; transform: none; transition: none; }
   .floaty, .floaty-slow, .marquee-track { animation: none; }
+  /* The clock still ticks; the digits just stop moving to get there. */
+  .tile-tick { animation: none; }
   .check-pop { animation: none; }
   .ring-draw, .tick-draw { animation: none; stroke-dashoffset: 0; }
 }

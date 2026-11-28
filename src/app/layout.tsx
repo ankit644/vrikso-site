@@ -5,6 +5,7 @@ import "./globals.css";
 import { SITE } from "@/lib/site";
 import { JsonLd, ORGANIZATION, WEBSITE } from "@/lib/jsonld";
 import AnalyticsEvents from "@/components/analytics-events";
+import { SaleStrip } from "@/components/sale-banner";
 
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
 
@@ -43,6 +44,10 @@ export default function RootLayout({
         <JsonLd data={ORGANIZATION} />
         <JsonLd data={WEBSITE} />
         <AnalyticsEvents />
+        {/* Above the sticky header in the flow, so it scrolls away instead of
+            permanently eating a band of a phone screen. Renders nothing once
+            SALE.endsAt has passed. */}
+        <SaleStrip />
         {children}
       </body>
       {GA_ID ? <GoogleAnalytics gaId={GA_ID} /> : null}

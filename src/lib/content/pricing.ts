@@ -224,7 +224,7 @@ export const PRICING_VERTICALS: PricingVertical[] = [
     key: "billing",
     label: "Billing",
     pitches: {
-      free: "Unlimited GST invoices, free for good.",
+      free: "200 GST invoices a month, free for good.",
       shop: "For one shop that bills every single day.",
       business: "For back offices and more than one GSTIN.",
     },
@@ -234,7 +234,7 @@ export const PRICING_VERTICALS: PricingVertical[] = [
           label: "What you get",
           items: [
             { text: "1 user" },
-            { text: "Unlimited GST invoices" },
+            { text: "200 GST invoices a month" },
             { text: "Vrikso branding on invoices" },
             { text: "Payments, ledger & outstanding" },
             { text: "Android, iPhone & computer" },
@@ -254,6 +254,7 @@ export const PRICING_VERTICALS: PricingVertical[] = [
           label: "Everything in Free, plus",
           items: [
             { text: "3 users" },
+            { text: "Unlimited invoices" },
             { text: "Your branding on invoices, not ours" },
             { text: "Estimates & quotations" },
             { text: "GSTR-1 export & HSN summary" },
@@ -297,7 +298,7 @@ export const PRICING_VERTICALS: PricingVertical[] = [
       {
         title: "Invoicing",
         rows: [
-          { label: "GST invoices", free: "Unltd", shop: "Unltd", business: "Unltd" },
+          { label: "GST invoices", free: "200/mo", shop: "Unltd", business: "Unltd" },
           { label: "Invoice branding", free: "Vrikso", shop: "Yours", business: "Yours" },
           { label: "Estimates & quotations", free: false, shop: true, business: true },
           { label: "WhatsApp invoice sharing", free: true, shop: true, business: true },
@@ -594,8 +595,8 @@ export const PRICING_FAQS = [
     a: "No, none. The price is everything: hosting, backups, updates and support included. Compare that to desktop software at ₹12,000–25,000 up front plus a yearly AMC and dealer visits.",
   },
   {
-    q: "Why is the price the same for Distribution, Billing and Restaurant?",
-    a: "Because it's one platform. You pick the product that fits your business; the plan and price stay the same simple card. For restaurants, the Business plan is per outlet.",
+    q: "Why is the price the same for Distribution, Billing, Restaurant and Jewellery?",
+    a: "Because it's one platform. You pick the product that fits your business; the plan and price stay the same simple card. For restaurants the Business plan is per outlet, and for jewellery it is per showroom.",
   },
   {
     q: "Need more than 10 users?",

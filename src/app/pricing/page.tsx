@@ -3,6 +3,7 @@ import SiteHeader from "@/components/site-header";
 import SiteFooter from "@/components/site-footer";
 import Reveal from "@/components/reveal";
 import PricingSection from "@/components/pricing-section";
+import { SaleBanner } from "@/components/sale-banner";
 import { SITE, waLink } from "@/lib/site";
 import { PRICING_FAQS as FAQS, PRICING_PROMISES } from "@/lib/content/pricing";
 import { JsonLd, softwareApplication, faqPage } from "@/lib/jsonld";
@@ -35,6 +36,14 @@ export default function PricingPage() {
                   Two choices, that&apos;s it: pick your business, pick how you pay. The price is
                   the same for every product — no licence fees, no AMC, no surprises.
                 </p>
+              </div>
+            </Reveal>
+
+            {/* Between the promise and the plans: the reader has just been told
+                the prices are simple, and this is the reason to act today. */}
+            <Reveal delay={90}>
+              <div className="mt-12">
+                <SaleBanner />
               </div>
             </Reveal>
 

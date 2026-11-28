@@ -1,6 +1,9 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
+import razorpayLogo from "../../public/brand/razorpay.png";
+import upiLogo from "../../public/brand/upi.png";
 import {
   CYCLES,
   PLANS,
@@ -95,9 +98,6 @@ function priceLines(plan: Plan, cycle: CycleKey) {
  * marks are a statement of fact, not decoration. If the provider ever changes,
  * change this row with it.
  *
- * The marks are drawn inline rather than loaded as images so the row costs no
- * requests and stays crisp. To swap in the official brand SVGs later, replace
- * the two glyph components below — nothing else needs to move.
  */
 function PaymentTrust() {
   return (
@@ -130,33 +130,24 @@ function PaymentTrust() {
   );
 }
 
-/** Razorpay: the blue chevron glyph beside the wordmark. */
+/**
+ * The official marks, supplied by the brand owners and committed to
+ * public/brand. Both were trimmed of their transparent margins and stored at
+ * 64px tall, so they stay sharp on a 3× phone while costing a few KB.
+ *
+ * UPI is set slightly taller than Razorpay on purpose: its artwork carries the
+ * "UNIFIED PAYMENTS INTERFACE" line under the letters, so matching the box
+ * heights would leave its wordmark visibly smaller than Razorpay's.
+ *
+ * Static imports, so the intrinsic size travels with the file and the row
+ * reserves its space before the images decode — no shift as the page settles.
+ */
 function RazorpayMark() {
-  return (
-    <span className="inline-flex items-center gap-1" role="img" aria-label="Razorpay">
-      <svg width="12" height="15" viewBox="0 0 12 15" fill="none" aria-hidden>
-        <path d="M7.4 0 6.1 4.6 2.6 6.7 4.3 0H1.1L0 15h3.2l1.3-4.8 3.4-2-1.8 6.8h3.2L12 0H7.4Z" fill="#3395FF" />
-      </svg>
-      <span className="font-display text-[0.92rem] leading-none font-bold tracking-tight text-[#072654]">
-        Razorpay
-      </span>
-    </span>
-  );
+  return <Image src={razorpayLogo} alt="Razorpay" className="h-[0.95rem] w-auto" />;
 }
 
-/** UPI: the NPCI wordmark with its green-and-orange arrow. */
 function UpiMark() {
-  return (
-    <span className="inline-flex items-center gap-1" role="img" aria-label="UPI">
-      <svg width="13" height="14" viewBox="0 0 13 14" fill="none" aria-hidden>
-        <path d="M0 0h4.4L1.9 14H0V0Z" fill="#0F9D58" />
-        <path d="M5.2 0h4.4L7.1 14H3.3L5.2 0Z" fill="#F47216" />
-      </svg>
-      <span className="font-display text-[0.92rem] leading-none font-bold tracking-tight text-[#0C2451]">
-        UPI
-      </span>
-    </span>
-  );
+  return <Image src={upiLogo} alt="UPI" className="h-[1.2rem] w-auto" />;
 }
 
 function TogglePill({

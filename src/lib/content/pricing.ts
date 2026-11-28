@@ -9,7 +9,7 @@
 
 export type CycleKey = "monthly" | "yearly" | "threeYear";
 export type PlanKey = "free" | "shop" | "business";
-export type VerticalKey = "distribution" | "billing" | "restaurant";
+export type VerticalKey = "distribution" | "billing" | "restaurant" | "jewellery";
 
 export const CYCLES: { key: CycleKey; label: string; badge?: string }[] = [
   { key: "monthly", label: "Monthly" },
@@ -435,6 +435,129 @@ export const PRICING_VERTICALS: PricingVertical[] = [
     ],
     compare:
       "Compare: typical restaurant POS packages start around ₹10,000 a year plus setup and per-module charges. Vrikso Business: ₹8,999 all-in, ₹0 setup.",
+  },
+  {
+    key: "jewellery",
+    label: "Jewellery",
+    note: "Business plan is per showroom.",
+    pitches: {
+      free: "Bill a piece properly, before you pay anything.",
+      shop: "For one counter that bills and takes old gold.",
+      business: "For schemes, girvi and karigar work too.",
+    },
+    features: {
+      free: [
+        {
+          label: "What you get",
+          items: [
+            { text: "1 user" },
+            { text: "Daily metal rates, per purity" },
+            { text: "Billing that does the gold maths" },
+            { text: "Tag register with QR" },
+            { text: "Customer record & history" },
+          ],
+        },
+        {
+          label: "Not on Free",
+          items: [
+            { text: "Your own branding on bills", out: true },
+            { text: "Old gold, label printing & repairs", out: true },
+            { text: "Schemes, girvi & karigar", out: true },
+          ],
+        },
+      ],
+      shop: [
+        {
+          label: "Everything in Free, plus",
+          items: [
+            { text: "3 users" },
+            { text: "Your name on bills, not ours" },
+            { text: "Old gold with PAN declaration" },
+            { text: "Label printing & bulk tag import" },
+            { text: "Repair jobs" },
+            { text: "Day book, reports & GSTR-1 export" },
+          ],
+        },
+        {
+          label: "Not on Shop",
+          items: [
+            { text: "Savings schemes", out: true },
+            { text: "Girvi (pledge) loans", out: true },
+            { text: "Karigar accounts & multiple showrooms", out: true },
+          ],
+        },
+      ],
+      business: [
+        {
+          label: "Everything in Shop, plus",
+          items: [
+            { text: "10 users — counter, billing, owner" },
+            { text: "Savings schemes with maturity tracking" },
+            { text: "Girvi loans with interest & part payments" },
+            { text: "Karigar issue & receive accounts" },
+            { text: "Multiple showrooms" },
+            { text: "Priority WhatsApp support" },
+          ],
+        },
+      ],
+    },
+    comparison: [
+      {
+        title: "Team & platform",
+        rows: [
+          { label: "Users", free: "1", shop: "3", business: "10 +" },
+          { label: "Android, iPhone & computer", free: true, shop: true, business: true },
+          { label: "English & हिन्दी", free: true, shop: true, business: true },
+          { label: "Daily cloud backups", free: true, shop: true, business: true },
+        ],
+      },
+      {
+        title: "Counter & billing",
+        rows: [
+          { label: "Daily metal rates, per purity", free: true, shop: true, business: true },
+          { label: "Metal, making, wastage & stones on the bill", free: true, shop: true, business: true },
+          { label: "Bill branding", free: "Vrikso", shop: "Yours", business: "Yours" },
+          { label: "WhatsApp bill sharing", free: true, shop: true, business: true },
+          { label: "Estimates", free: false, shop: true, business: true },
+        ],
+      },
+      {
+        title: "Stock & tagging",
+        rows: [
+          { label: "Tag register with QR", free: true, shop: true, business: true },
+          { label: "HUID & hallmarking details", free: true, shop: true, business: true },
+          { label: "Label printing", free: false, shop: true, business: true },
+          { label: "Bulk tag import", free: false, shop: true, business: true },
+        ],
+      },
+      {
+        title: "Old gold, repairs & customers",
+        rows: [
+          { label: "Customer record & history", free: true, shop: true, business: true },
+          { label: "Old-gold intake with PAN declaration", free: false, shop: true, business: true },
+          { label: "Repair jobs", free: false, shop: true, business: true },
+        ],
+      },
+      {
+        title: "Schemes, girvi & karigar",
+        rows: [
+          { label: "Savings schemes & maturity", free: false, shop: false, business: true },
+          { label: "Girvi (pledge) loans", free: false, shop: false, business: true },
+          { label: "Karigar issue & receive", free: false, shop: false, business: true },
+        ],
+      },
+      {
+        title: "Reports & support",
+        rows: [
+          { label: "Day book & sales reports", free: false, shop: true, business: true },
+          { label: "GSTR-1 export", free: false, shop: true, business: true },
+          { label: "Multiple showrooms", free: false, shop: false, business: true },
+          { label: "WhatsApp support", free: true, shop: true, business: "Priority" },
+        ],
+      },
+    ],
+    compare:
+      "Compare: most jewellery software in India quotes privately, and the few that publish run roughly ₹5,000 to ₹30,000 a year before AMC. Vrikso Business: ₹8,999 a year, everything included, no AMC.",
   },
 ];
 

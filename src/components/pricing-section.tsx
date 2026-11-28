@@ -87,6 +87,78 @@ function priceLines(plan: Plan, cycle: CycleKey) {
   };
 }
 
+/**
+ * Payment trust row under the plan intro.
+ *
+ * Razorpay is the real rail — subscriptions are collected through Razorpay
+ * payment links and the reference is recorded against the tenant — so these
+ * marks are a statement of fact, not decoration. If the provider ever changes,
+ * change this row with it.
+ *
+ * The marks are drawn inline rather than loaded as images so the row costs no
+ * requests and stays crisp. To swap in the official brand SVGs later, replace
+ * the two glyph components below — nothing else needs to move.
+ */
+function PaymentTrust() {
+  return (
+    /* The hairline separators are hidden below sm: the row wraps on a 360px
+       phone and a divider left stranded at the end of a line reads as a
+       mistake. The gap alone keeps the three marks apart there. */
+    <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-line pt-4 sm:gap-x-3">
+      <RazorpayMark />
+      <span aria-hidden className="hidden h-3.5 w-px bg-line sm:inline-block" />
+      <span className="inline-flex items-center gap-1.5 text-[0.78rem] font-semibold text-ink-soft">
+        <svg
+          width="15"
+          height="15"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth={1.8}
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          aria-hidden
+        >
+          <path d="M12 3 5 6v5.5c0 4.3 2.9 7.6 7 9.5 4.1-1.9 7-5.2 7-9.5V6l-7-3Z" />
+          <path d="m9 12 2 2 4-4" />
+        </svg>
+        Secure payments
+      </span>
+      <span aria-hidden className="hidden h-3.5 w-px bg-line sm:inline-block" />
+      <UpiMark />
+    </div>
+  );
+}
+
+/** Razorpay: the blue chevron glyph beside the wordmark. */
+function RazorpayMark() {
+  return (
+    <span className="inline-flex items-center gap-1" role="img" aria-label="Razorpay">
+      <svg width="12" height="15" viewBox="0 0 12 15" fill="none" aria-hidden>
+        <path d="M7.4 0 6.1 4.6 2.6 6.7 4.3 0H1.1L0 15h3.2l1.3-4.8 3.4-2-1.8 6.8h3.2L12 0H7.4Z" fill="#3395FF" />
+      </svg>
+      <span className="font-display text-[0.92rem] leading-none font-bold tracking-tight text-[#072654]">
+        Razorpay
+      </span>
+    </span>
+  );
+}
+
+/** UPI: the NPCI wordmark with its green-and-orange arrow. */
+function UpiMark() {
+  return (
+    <span className="inline-flex items-center gap-1" role="img" aria-label="UPI">
+      <svg width="13" height="14" viewBox="0 0 13 14" fill="none" aria-hidden>
+        <path d="M0 0h4.4L1.9 14H0V0Z" fill="#0F9D58" />
+        <path d="M5.2 0h4.4L7.1 14H3.3L5.2 0Z" fill="#F47216" />
+      </svg>
+      <span className="font-display text-[0.92rem] leading-none font-bold tracking-tight text-[#0C2451]">
+        UPI
+      </span>
+    </span>
+  );
+}
+
 function TogglePill({
   active,
   onClick,
@@ -182,10 +254,9 @@ export default function PricingSection() {
             <p className="mt-4 flex flex-wrap items-center gap-x-2.5 gap-y-1.5 text-[0.7rem] font-semibold text-ink-faint">
               <span>No card needed</span>
               <span aria-hidden>·</span>
-              <span>UPI &amp; cards</span>
-              <span aria-hidden>·</span>
               <span>Cancel anytime</span>
             </p>
+            <PaymentTrust />
           </div>
 
           {/* `md:contents` dissolves this wrapper from md up, so each plan goes

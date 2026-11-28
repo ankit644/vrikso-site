@@ -164,7 +164,10 @@ function TogglePill({
       type="button"
       onClick={onClick}
       aria-pressed={active}
-      className={`inline-flex min-h-11 items-center gap-1.5 rounded-full px-4 text-sm font-semibold transition-colors ${
+      /* Full-width cell inside the phone grid, free-floating pill from sm up.
+         flex-wrap lets a label + badge break into two centred lines in a
+         narrow cell instead of forcing the pill wider than its column. */
+      className={`inline-flex min-h-11 w-full flex-wrap items-center justify-center gap-x-1.5 gap-y-0 rounded-full px-3 text-sm font-semibold transition-colors sm:w-auto sm:px-4 ${
         active ? "bg-ink text-paper shadow-[var(--shadow-sm)]" : "text-ink-soft hover:text-ink"
       }`}
     >
@@ -181,13 +184,17 @@ export default function PricingSection() {
 
   return (
     <div>
-      {/* Two independent choices, side by side — business, then billing cycle. */}
-      <div className="mt-10 flex flex-wrap items-start justify-center gap-x-8 gap-y-6">
+      {/* Two independent choices — business, then billing cycle.
+          On a phone each group is a full-width segmented grid (2×2 for the four
+          products, 3-up for the cycles): free-flowing pills wrap there and strand
+          "Jewellery" or "3 years" alone on a second line, which reads as broken.
+          From sm up they go back to centred inline pill rails. */}
+      <div className="mt-10 flex flex-col items-stretch gap-6 sm:flex-row sm:flex-wrap sm:items-start sm:justify-center sm:gap-x-8">
         <div className="text-center">
           <p className="text-[0.68rem] font-bold tracking-wider text-ink-faint uppercase">
             Your business
           </p>
-          <div className="mt-2 inline-flex flex-wrap justify-center gap-1 rounded-full border border-line bg-paper-3 p-1 shadow-[var(--shadow-sm)]">
+          <div className="mt-2 grid grid-cols-2 gap-1 rounded-[22px] border border-line bg-paper-3 p-1 shadow-[var(--shadow-sm)] sm:inline-flex sm:flex-wrap sm:justify-center sm:rounded-full">
             {PRICING_VERTICALS.map((v) => (
               <TogglePill key={v.key} active={v.key === vertical} onClick={() => setVertical(v.key)}>
                 {v.label}
@@ -200,13 +207,13 @@ export default function PricingSection() {
           <p className="text-[0.68rem] font-bold tracking-wider text-ink-faint uppercase">
             How you pay
           </p>
-          <div className="mt-2 inline-flex flex-wrap justify-center gap-1 rounded-full border border-line bg-paper-3 p-1 shadow-[var(--shadow-sm)]">
+          <div className="mt-2 grid grid-cols-3 gap-1 rounded-[22px] border border-line bg-paper-3 p-1 shadow-[var(--shadow-sm)] sm:inline-flex sm:flex-wrap sm:justify-center sm:rounded-full">
             {CYCLES.map((cyc) => (
               <TogglePill key={cyc.key} active={cyc.key === cycle} onClick={() => setCycle(cyc.key)}>
                 {cyc.label}
                 {cyc.badge && (
                   <span
-                    className={`rounded-full px-2 py-0.5 text-[0.6rem] font-bold tracking-wide uppercase ${
+                    className={`rounded-full px-1.5 py-0.5 text-[0.52rem] font-bold tracking-wide whitespace-nowrap uppercase sm:px-2 sm:text-[0.6rem] ${
                       cyc.key === cycle ? "bg-paper/20 text-paper" : "bg-violet/10 text-violet-deep"
                     }`}
                   >

@@ -274,19 +274,31 @@ export function SaleStrip() {
   const left = useCountdown(SALE.endsAt);
   if (!left) return null;
 
+  const pad = (n: number) => String(n).padStart(2, "0");
+
   return (
     <a
       href="/pricing"
       className="block bg-[linear-gradient(100deg,#150D2E_28%,#2B1550_72%,#3A1D4F)] px-4 py-2 text-white transition-opacity hover:opacity-95"
     >
-      <span className="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-x-4 gap-y-2">
-        <span className="text-[0.78rem] font-semibold">
+      <span className="mx-auto flex max-w-6xl flex-col items-center gap-y-1 sm:flex-row sm:flex-wrap sm:justify-center sm:gap-x-4 sm:gap-y-2">
+        <span className="text-center text-[0.78rem] leading-snug font-semibold">
           <span aria-hidden className="mr-2 inline-block h-1.5 w-1.5 rounded-full bg-[var(--saffron)] align-middle" />
           Black Friday — {SALE.seats} founding tickets at{" "}
           <span className="text-[#F3B26A]">half price, for life</span>
         </span>
-        <Clock left={left} />
-        <span className="text-[0.72rem] font-semibold text-[#F3B26A] underline-offset-4 hover:underline">
+
+        {/* Tiles need a desk; a phone strip gets the time as plain figures. */}
+        <span className="hidden sm:block">
+          <Clock left={left} />
+        </span>
+        <span className="text-[0.72rem] font-semibold text-white/75 tabular-nums sm:hidden">
+          Ends in {pad(left.days)}d : {pad(left.hours)}h : {pad(left.minutes)}m :{" "}
+          {pad(left.seconds)}s
+          <span className="ml-2 text-[#F3B26A]">Claim yours →</span>
+        </span>
+
+        <span className="hidden text-[0.72rem] font-semibold text-[#F3B26A] underline-offset-4 hover:underline sm:block">
           Claim yours →
         </span>
       </span>

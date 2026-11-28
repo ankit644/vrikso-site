@@ -26,6 +26,14 @@ const DAYS: Record<CycleKey, number> = { monthly: 30, yearly: 365, threeYear: 10
 const MATRIX_COLS =
   "grid grid-cols-[minmax(0,1fr)_4.25rem_4.25rem_4.75rem] md:grid-cols-[minmax(220px,410fr)_repeat(3,minmax(0,256fr))]";
 
+/**
+ * The plan block only adopts the matrix grid from md up. Those ~4.5rem phone
+ * columns are sized for a tick, and a price, a badge and a button cannot live
+ * in them — they collide and clip. On a phone the block stacks instead, and the
+ * plans get the full width as three cards (see `md:contents` below).
+ */
+const HEADER_COLS = "md:grid md:grid-cols-[minmax(220px,410fr)_repeat(3,minmax(0,256fr))]";
+
 /** Offset of the sticky site header: the 3.75rem pill plus its 0.75rem top padding. */
 const STICKY_TOP = "top-[4.5rem]";
 
@@ -163,7 +171,7 @@ export default function PricingSection() {
         {/* Sticky only from md up: the block is tall, and on a phone pinning it
             would cover most of the screen. */}
         <div
-          className={`${MATRIX_COLS} ${STICKY_TOP} z-20 border-b border-line bg-paper-3 md:sticky md:shadow-[0_14px_22px_-20px_rgba(17,12,34,0.6)]`}
+          className={`${HEADER_COLS} ${STICKY_TOP} z-20 border-b border-line bg-paper-3 md:sticky md:shadow-[0_14px_22px_-20px_rgba(17,12,34,0.6)]`}
         >
           <div className="border-line px-5 py-6 md:border-r md:px-7">
             <h2 className="font-display text-2xl font-semibold">Choose your plan</h2>
@@ -180,59 +188,89 @@ export default function PricingSection() {
             </p>
           </div>
 
-          {PLANS.map((plan) => {
-            const line = priceLines(plan, cycle);
-            const feat = plan.featured;
-            return (
-              <div
-                key={plan.key}
-                className={`flex flex-col items-center border-line px-3 py-6 text-center md:border-l ${
-                  feat ? "bg-lilac/40" : ""
-                }`}
-              >
-                <p
-                  className={`font-display text-lg font-semibold ${
-                    feat ? "text-violet-deep" : "text-ink"
+          {/* `md:contents` dissolves this wrapper from md up, so each plan goes
+              back to being a direct child of the matrix grid and stays locked to
+              the column it labels. On a phone it is a real 3-up row instead. */}
+          <div className="grid grid-cols-3 md:contents">
+            {PLANS.map((plan) => {
+              const line = priceLines(plan, cycle);
+              const feat = plan.featured;
+              return (
+                <div
+                  key={plan.key}
+                  className={`flex flex-col items-center border-line px-2 py-5 text-center md:px-3 md:py-6 md:border-l ${
+                    feat ? "bg-lilac/40" : ""
                   }`}
                 >
-                  {plan.name}
-                </p>
-                <p className="mt-1 min-h-4 text-xs text-ink-faint">
-                  {line.was ? <s>{line.was.strike}</s> : " "}
-                </p>
-                <p className="font-display mt-0.5 text-3xl font-semibold tracking-tight tabular-nums">
-                  {line.headline}
-                  <span className="ml-1 align-middle text-sm font-normal text-ink-faint">
-                    {line.unit}
-                  </span>
-                </p>
-                <p className="mt-1.5 min-h-8 text-[0.72rem] leading-relaxed text-ink-soft">
-                  {line.sub}
-                </p>
-                <p className="mt-1.5">
-                  <span
-                    className={`inline-flex items-center rounded-full px-2.5 py-0.5 text-[0.68rem] font-semibold ${
-                      feat
-                        ? "bg-violet/15 text-violet-deep"
-                        : "bg-lilac text-violet-deep ring-1 ring-lilac-line"
+                  <p
+                    className={`font-display text-base font-semibold md:text-lg ${
+                      feat ? "text-violet-deep" : "text-ink"
                     }`}
                   >
-                    {line.perDay ?? "Free forever"}
-                  </span>
-                </p>
-                <a
-                  href={SITE.appUrl}
-                  className={
-                    feat
-                      ? "btn-primary mt-4 !min-h-10 w-full !text-sm"
-                      : "mt-4 inline-flex min-h-10 w-full items-center justify-center rounded-full border border-ink/20 text-sm font-semibold text-ink transition-transform hover:scale-[1.02] hover:bg-paper active:scale-95"
-                  }
-                >
-                  {plan.cta}
-                </a>
-              </div>
-            );
-          })}
+                    {plan.name}
+                  </p>
+                  <p className="mt-1 min-h-4 text-[0.65rem] text-ink-faint md:text-xs">
+                    {line.was ? <s>{line.was.strike}</s> : " "}
+                  </p>
+                  {/* The unit drops under the figure on a phone — "₹750/month" on
+                      one line overruns a third of a 390px screen and clips. */}
+                  <p className="font-display mt-0.5 text-xl leading-tight font-semibold tracking-tight tabular-nums md:text-3xl">
+                    {line.headline}
+                    <span className="block text-[0.65rem] font-normal text-ink-faint md:ml-1 md:inline md:align-middle md:text-sm">
+                      {line.unit}
+                    </span>
+                  </p>
+                  <p className="mt-1.5 min-h-8 text-[0.68rem] leading-relaxed text-ink-soft md:text-[0.72rem]">
+                    {line.sub}
+                  </p>
+                  <p className="mt-1.5">
+                    <span
+                      className={`inline-flex items-center rounded-full px-2.5 py-0.5 text-[0.68rem] font-semibold ${
+                        feat
+                          ? "bg-violet/15 text-violet-deep"
+                          : "bg-lilac text-violet-deep ring-1 ring-lilac-line"
+                      }`}
+                    >
+                      {line.perDay ?? "Free forever"}
+                    </span>
+                  </p>
+                  <a
+                    href={SITE.appUrl}
+                    className={
+                      /* btn-primary's 1.85rem padding-inline eats a third of a
+                         phone column and wraps the label to "Start / free", so
+                         it is trimmed back until there is room for it. */
+                      feat
+                        ? "btn-primary mt-4 !min-h-10 w-full !px-2 !text-xs whitespace-nowrap md:!px-[1.85rem] md:!text-sm"
+                        : "mt-4 inline-flex min-h-10 w-full items-center justify-center rounded-full border border-ink/20 px-2 text-xs font-semibold whitespace-nowrap text-ink transition-transform hover:scale-[1.02] hover:bg-paper active:scale-95 md:text-sm"
+                    }
+                  >
+                    {plan.cta}
+                  </a>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+
+        {/* Phones never pin the plan block — it would swallow the screen — and
+            its cards no longer sit above the matrix columns. This hairline bar
+            carries the column names down the table instead, so a tick five
+            groups later still says which plan it belongs to. */}
+        <div
+          className={`${MATRIX_COLS} ${STICKY_TOP} sticky z-10 border-b border-line bg-paper-3/95 backdrop-blur md:hidden`}
+        >
+          <span aria-hidden />
+          {PLANS.map((plan) => (
+            <span
+              key={plan.key}
+              className={`py-1.5 text-center text-[0.7rem] font-semibold ${
+                plan.featured ? "bg-lilac/40 text-violet-deep" : "text-ink-soft"
+              }`}
+            >
+              {plan.name}
+            </span>
+          ))}
         </div>
 
         {/* Every row renders a cell per column — group headers included — so the

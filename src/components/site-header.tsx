@@ -16,6 +16,7 @@ const NAV = [
 export default function SiteHeader() {
   const c = HOME;
   const [open, setOpen] = useState(false);
+  const [softwareOpen, setSoftwareOpen] = useState(false);
 
   // The open menu owns the screen: lock the page behind it so scrolling moves
   // the menu's own list, not the content underneath.
@@ -122,7 +123,12 @@ export default function SiteHeader() {
             type="button"
             aria-label={open ? "Close menu" : "Open menu"}
             aria-expanded={open}
-            onClick={() => setOpen((v) => !v)}
+            onClick={() => {
+              // Opening always starts with the Software group folded, so the
+              // menu reopens in its short form no matter how it was left.
+              if (!open) setSoftwareOpen(false);
+              setOpen(!open);
+            }}
             className="relative grid h-10 w-10 place-items-center rounded-full border border-line text-ink transition-colors hover:bg-paper-2 md:hidden"
           >
             <span className="relative block h-3.5 w-5">
@@ -168,19 +174,44 @@ export default function SiteHeader() {
               {l.label}
             </Link>
           ))}
-          <p className="px-3 pt-2 pb-1 text-[0.7rem] font-bold tracking-wide text-ink-faint uppercase">
+          {/* Software folds like an accordion: four products made the flat list
+              taller than a phone screen, and a buyer looking for Blog or
+              Contact shouldn't have to scroll past the whole catalogue. */}
+          <button
+            type="button"
+            aria-expanded={softwareOpen}
+            onClick={() => setSoftwareOpen((v) => !v)}
+            className="flex items-center justify-between rounded-xl px-3 py-3 text-[0.97rem] font-medium text-ink-soft transition-colors hover:bg-paper-2 hover:text-ink"
+          >
             {c.nav.software}
-          </p>
-          {c.softwareMenu.map((s) => (
-            <Link
-              key={s.href}
-              href={s.href}
-              onClick={() => setOpen(false)}
-              className="rounded-xl px-3 py-3 text-[0.97rem] font-medium text-ink-soft transition-colors hover:bg-paper-2 hover:text-ink"
+            <svg
+              width="10"
+              height="6"
+              viewBox="0 0 10 6"
+              fill="none"
+              aria-hidden
+              className={`transition-transform duration-200 ${softwareOpen ? "rotate-180" : ""}`}
             >
-              {s.name}
-            </Link>
-          ))}
+              <path d="m1 1 4 4 4-4" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+          </button>
+          <div
+            className={`overflow-hidden transition-[max-height,opacity] duration-300 ease-out ${
+              softwareOpen ? "max-h-72 opacity-100" : "max-h-0 opacity-0"
+            }`}
+          >
+            {c.softwareMenu.map((s) => (
+              <Link
+                key={s.href}
+                href={s.href}
+                onClick={() => setOpen(false)}
+                tabIndex={softwareOpen ? undefined : -1}
+                className="block rounded-xl py-3 pr-3 pl-6 text-[0.97rem] font-medium text-ink-soft transition-colors hover:bg-paper-2 hover:text-ink"
+              >
+                {s.name}
+              </Link>
+            ))}
+          </div>
           {NAV.slice(1).map((l) => (
             <Link
               key={l.href}

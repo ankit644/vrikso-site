@@ -90,15 +90,74 @@ discounts, sub-distributor logins, multiple companies and GSTR-1 export. Extra u
 are ₹119/month. All prices exclude GST.
 ```
 
+### Long description v2 — full distribution coverage
+
+Audited 2026-11-30 against the in-app Help Centre (`~/My-business-crm/src/lib/help/content/distribution/`),
+which is the real inventory of what the product does. v1 missed returns/credit notes,
+catalogue import, one-tap brand catalogues, supply confirmation, day-close and several
+reports. Use this version.
+
+```
+Vrikso is cloud business software for Indian trade, built inside a real FMCG
+distribution business rather than adapted from a generic accounting package. One
+platform takes the shape of four trades — distribution, GST billing, restaurant POS and
+jewellery — and runs on the phones your team already owns, in English or Hindi.
+
+DISTRIBUTION — THE WHOLE TRADE DAY
+Salesmen pick a shop by route, name, owner, phone or city, with the five most recent
+shops on top and the chosen route remembered all day. Sizes of the same product sit on
+one card, a full case is added with one tap, and an unfinished order is saved as a draft
+on the phone. Orders work with or without internet.
+The godown then confirms what is actually going out, so an order stays demand and supply
+is what left the warehouse — short supplies are recorded, not hidden. Picking and loading
+lists build from the day's orders, and delivery raises the GST invoice automatically.
+Goods coming back are handled as returns and credit notes, which carry through to GSTR-1.
+
+CATALOGUE AND STOCK
+Set up the brands you distribute and optional categories, add products one at a time,
+import your catalogue from a file, or load a brand's entire catalogue in a single tap —
+re-running it is safe, because existing SKUs are skipped. A product's rate is the all-in
+price the shop pays, with GST worked backwards out of it rather than added on top.
+
+BILLING, PAYMENTS AND COLLECTIONS
+GST invoices with your own number prefix and a due date driven by your credit-days
+setting, overdue flagging, bulk printing, WhatsApp sharing and Excel export. Record cash,
+UPI, cheque or bank against invoices, keep a per-shop ledger (khata), set credit limits,
+send WhatsApp payment reminders carrying a UPI link, and close off the day's cash and bank.
+
+REPORTS
+GSTR-1 export as an Excel workbook your CA can file from (B2B, B2C and product-wise
+sections, with credit notes included), an aging report bucketing every unpaid rupee by
+how old it is, collections by person, route performance, party-by-item sales, a stock
+wishlist that captures demand you do not yet carry, and an audit log.
+
+TEAM AND SCALE
+Staff logins with roles for salesmen, warehouse, counter and accounts, sub-distributor
+logins, and multiple companies under one account.
+
+Not included today: e-invoice and e-way bill are on the roadmap.
+
+PRICING, PUBLISHED OPENLY
+Free forever for one user. Shop Rs. 349/month (Rs. 2,999/year) for a single counter.
+Business Rs. 999/month (Rs. 8,999/year) for a team of up to ten, with routes and beats,
+offline orders, warehouse lists, scheme discounts, sub-distributor logins, multiple
+companies and GSTR-1 export. Extra users Rs. 119/month. All prices exclude GST.
+```
+
 ---
 
 ## 3. Feature list (tick-box style — what most forms want)
 
 **Sales & orders**
 - Field order booking app (works offline)
+- Shop picker by route / name / owner / phone / city, recent shops first
+- Draft orders saved on the phone
+- Case / box quantities alongside loose pieces
 - Routes / beats per salesman
 - Sub-distributor logins
 - Scheme and per-item discounts
+- Supply confirmation (order = demand, supplied = what left the godown)
+- Returns and credit notes
 - Stock wishlist (demand capture)
 
 **Billing & GST**
@@ -112,6 +171,10 @@ are ₹119/month. All prices exclude GST.
 
 **Inventory & warehouse**
 - Stock tracking and purchase entry
+- Brands (companies) and categories
+- Catalogue import from a file
+- One-tap load of a distributed brand's whole catalogue (re-runnable, skips existing SKUs)
+- GST-inclusive rates (tax worked backwards, never added on top)
 - Warehouse picking lists & loading lists
 - Multi-company / multi-location
 
@@ -121,10 +184,16 @@ are ₹119/month. All prices exclude GST.
 - Credit limits
 - Aging report (0–30 / 31–60 / 60+)
 - WhatsApp payment reminders with UPI link
+- Cash & bank day close
+- Invoice number prefix + credit-days due dates + overdue flagging
 
 **Reports**
 - Daily sales summary
 - Sales by company, product, salesman, route
+- Collections by person
+- Route performance
+- Party report by item
+- Audit log
 - Day book, Excel export
 
 **Platform**
@@ -212,8 +281,8 @@ These matter — directories and AI assistants both punish claims that collapse.
 | Directory | Account | Listing submitted | Live | Notes |
 | --- | --- | --- | --- | --- |
 | SoftwareSuggest | ✅ 2026-11-27 | ✅ submitted | ⏳ **Unapproved** (in review) | Profile incomplete — "Overview Provided by: --NA--". Fill overview/pricing/screenshots to clear review. |
-| G2 | ⏳ needs login | ☐ | ☐ | Verified 2026-11-27: searching "Vrikso" returns **no results**, so use the "Add it now" path, not claim. Blocked at the my.G2 sign-in gate — "You must be validated through LinkedIn or business email to proceed". |
-| Capterra + GetApp + Software Advice | — | — | — | **Same my.G2 account** — the sign-in page itself states it manages "G2, Capterra, Software Advice, and GetApp". Steps 3 and 4 are one login, not two. |
+| G2 | ✅ | ✅ | ✅ **LIVE** — g2.com/products/vrikso/reviews | Completeness **40%**: logo, pricing (₹0/349/999 rendered correctly), 5 screenshots and the **full v2 description** all applied 2026-11-30. Languages English+Hindi; Software Type = Hosted Deployment. ⚠️ Categorised as Retail Software → **Retail Management Software** — wrong shelf for a distribution product; request Distribution / Wholesale ERP categories. ⚠️ An "Integrations (5)" block lists CloudSync / DataVault / FlowKit / NexaTools / PulseAPI — **not real Vrikso integrations**; it sits under a "Starter" upsell badge so it is probably a mock shown only to admins, but confirm via Preview as Buyer and raise with G2 support if buyers can see it. |
+| Capterra + GetApp + Software Advice | ✅ | ✅ | ⏳ | **Same my.G2 account** — cross-publish to all four was ticked at submission. Confirmed in-product: "Four Marketplaces, One Platform". |
 | Techjockey | ☐ | ☐ | ☐ | ⚠️ **Not a free directory — commission agreement required. Decision needed, see §10.** |
 | Google Play Store | ☐ | ☐ | ☐ | **Needs an Android build + D-U-N-S number — see §9** |
 | D-U-N-S (prerequisite) | — | ✅ **submitted 2026-11-27** | ⏳ awaiting D&B contact | Ref **DR112720263835250112**. Reason = Google Developer. Up to 30 business days → expect by **mid-January 2027**. Keep PAN / GST cert / incorporation proof / address proof ready for the verification call. |

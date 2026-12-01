@@ -7,7 +7,7 @@ export const SITE = {
   whatsapp: "919555665689",
   supportEmail: "support@vrikso.com",
   socials: {
-    linkedin: "https://www.linkedin.com/in/vrikso-erp-085940417/",
+    linkedin: "https://www.linkedin.com/company/vrikso/",
     instagram: "https://www.instagram.com/vrikso_erp/",
     facebook: "https://www.facebook.com/share/1DSTbLvScQ",
   },

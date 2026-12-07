@@ -16,7 +16,16 @@ export type BlogBlock =
 
 export type BlogPost = {
   slug: string;
+  /** The headline, used as the on-page H1 and as the shareable OG title. */
   title: string;
+  /**
+   * SERP title, when the headline is the wrong shape for one. A headline can
+   * run long and read editorially; a title tag has ~60 characters before
+   * Google truncates it (and the layout spends 9 of those on "— Vrikso"), so
+   * the query and the number that answers it have to come first. Set this
+   * only where the two genuinely differ — otherwise `title` is used.
+   */
+  metaTitle?: string;
   description: string;
   category: string;
   author: string;
@@ -304,6 +313,11 @@ export const POSTS: BlogPost[] = [
   {
     slug: "marg-erp-alternatives",
     title: "Marg ERP Alternatives (2026): 7 Options, and How to Leave Without Losing Your Data",
+    // Position 6.2 earning zero clicks. The old headline spent its visible
+    // characters on the data-export promise and truncated before saying
+    // anything the competing results don't; published prices are the one
+    // thing this SERP's other entries can't show.
+    metaTitle: "Marg ERP Alternatives 2026: 7 Options, Real Prices",
     description:
       "Leaving Marg ERP? BUSY, SWIL, TallyPrime, MargBooks, Vyapar, LOGIC ERP and Vrikso compared on real published prices — plus the three questions that decide your replacement, and how to get your data out intact.",
     category: "Buyer's Guide",
@@ -569,6 +583,10 @@ export const POSTS: BlogPost[] = [
   {
     slug: "marg-erp-vs-vyapar-distributors",
     title: "Marg ERP vs Vyapar (2026): Real Prices, Honest Verdict for Distributors",
+    // Position 6.4 on both "marg vs vyapar" and "marg erp vs vyapar", zero
+    // clicks on either. Dropping the trailing "for Distributors" pulls the
+    // price-and-verdict promise inside the visible length.
+    metaTitle: "Marg ERP vs Vyapar 2026: Real Prices, Honest Verdict",
     description:
       "Marg ERP (₹5,550–₹26,000 + yearly renewal) vs Vyapar (free–₹4,799/year) compared honestly for distributors in 2026 — the real dealer pricing, scheme and expiry handling, field sales, and the one question that decides which to buy.",
     category: "Buyer's Guide",
@@ -728,8 +746,14 @@ export const POSTS: BlogPost[] = [
   {
     slug: "rapido-ownly-zero-commission-food-delivery",
     title: "Ownly by Rapido: Is Zero-Commission Food Delivery Real — and Should You List?",
+    // Deliberately NOT optimised for clicks. This page's 961 impressions are
+    // mostly diners ("is ownly real or fake", "ownly customer care number",
+    // city availability) — the wrong audience, who will never buy software.
+    // Naming the restaurant owner filters them out: fewer clicks, better ones.
+    // Only "ownly restaurant partner" and "ownly commission" are ours.
+    metaTitle: "Ownly by Rapido 2026: Should Your Restaurant List?",
     description:
-      "Rapido moved its zero-commission food app Ownly into the main Rapido app days before the Aug 15 Zomato-Swiggy boycott. How the model works, the ₹500-order math, the catch, and a listing playbook.",
+      "What Ownly by Rapido actually pays a restaurant: how zero commission works, the ₹500-order math against Zomato and Swiggy, the catch nobody mentions, and a straight answer on whether to list.",
     category: "Operations",
     author: "Vrikso Team",
     date: "2026-08-08",
@@ -1266,6 +1290,10 @@ export const POSTS: BlogPost[] = [
   {
     slug: "become-fmcg-distributor-india-cost-margin",
     title: "How to Become an FMCG Distributor in India: Real Costs, Margins & ROI (2026)",
+    // Serves two query families at once — "how to become a fmcg distributor"
+    // (pos 9.4) and "fmcg distributorship cost" (pos 5.3) — so it keeps the
+    // question verbatim and answers it with the two numbers in the body.
+    metaTitle: "How to Become an FMCG Distributor: ₹2 Lakh+, 3–5% Margin",
     description:
       "What an FMCG distributorship really costs in 2026 — investment from ₹2 lakh by company tier, the true 3–5% margins, monthly take-home at three business sizes, financing options (Mudra, CC limits, channel finance) and the ROI formula companies use.",
     category: "Playbooks",
@@ -1342,6 +1370,11 @@ export const POSTS: BlogPost[] = [
   {
     slug: "kirana-store-profit-margin-india",
     title: "Kirana Store Profit Margin & Monthly Income in India: Real 2026 Numbers by Category",
+    // 1,380 impressions at position 6.3 for 0.4% CTR. These SERPs carry an AI
+    // Overview, so the headline has to prove the page holds the answer rather
+    // than promise it — both numbers, for both query families (margin % and
+    // monthly income), inside the truncation limit.
+    metaTitle: "Kirana Store Profit Margin 2026: 8–12%, Income ₹20k–1.5L",
     description:
       "Kirana margins category by category (2–25%), the 8–12% blended average, what a shop spends monthly, and honest owner-income scenarios from ₹20,000 to ₹1.5 lakh — plus what quick commerce is actually doing to the data.",
     category: "Growth",

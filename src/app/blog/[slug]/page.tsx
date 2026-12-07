@@ -39,7 +39,9 @@ export async function generateMetadata({
   if (!post) return { title: "Not found" };
   const url = `${SITE.url}/blog/${post.slug}`;
   return {
-    title: post.title,
+    // metaTitle (when set) is the search-result title; the headline stays on
+    // the page and on social cards, where length is not rationed.
+    title: post.metaTitle ?? post.title,
     description: post.description,
     keywords: post.tags,
     alternates: { canonical: `/blog/${post.slug}` },

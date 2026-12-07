@@ -81,7 +81,7 @@ export default async function BlogPostPage({
     url: `${SITE.url}/blog/${post.slug}`,
     ...(post.image ? { image: `${SITE.url}${post.image}` } : {}),
     datePublished: post.date,
-    dateModified: post.date,
+    dateModified: post.updated ?? post.date,
     author: { "@type": "Organization", name: post.author },
     publisher: { "@id": `${SITE.url}/#organization` },
     mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE.url}/blog/${post.slug}` },

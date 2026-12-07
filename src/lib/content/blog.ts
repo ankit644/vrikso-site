@@ -29,7 +29,15 @@ export type BlogPost = {
   description: string;
   category: string;
   author: string;
-  date: string; // ISO yyyy-mm-dd
+  date: string; // ISO yyyy-mm-dd — first published
+  /**
+   * ISO yyyy-mm-dd of the last meaningful change: body edits, re-verified
+   * prices, a rewritten title or description. Drives sitemap `lastmod` and
+   * schema `dateModified`, which both defaulted to the publish date before —
+   * so every refresh we shipped looked to Google like nothing had changed.
+   * Leave unset for posts untouched since publication.
+   */
+  updated?: string;
   readMins: number;
   cover: number; // 0-5 palette selector for the SVG fallback cover
   image?: string; // optional real cover image under /public (overrides the SVG)
@@ -323,6 +331,7 @@ export const POSTS: BlogPost[] = [
     category: "Buyer's Guide",
     author: "Vrikso Team",
     date: "2026-11-14",
+    updated: "2026-12-07",
     readMins: 11,
     cover: 3,
     tags: ["Marg ERP", "alternatives", "distribution software", "buyer's guide"],
@@ -592,6 +601,7 @@ export const POSTS: BlogPost[] = [
     category: "Buyer's Guide",
     author: "Vrikso Team",
     date: "2026-08-12",
+    updated: "2026-12-07",
     readMins: 9,
     cover: 4,
     image: "/post-marg-vyapar.webp",
@@ -757,6 +767,7 @@ export const POSTS: BlogPost[] = [
     category: "Operations",
     author: "Vrikso Team",
     date: "2026-08-08",
+    updated: "2026-12-07",
     readMins: 9,
     cover: 0,
     image: "/post-rapido-ownly.webp",
@@ -1299,6 +1310,7 @@ export const POSTS: BlogPost[] = [
     category: "Playbooks",
     author: "Vrikso Team",
     date: "2026-07-22",
+    updated: "2026-12-07",
     readMins: 12,
     cover: 1,
     image: "/post-fmcg-distributor.webp",
@@ -1380,6 +1392,7 @@ export const POSTS: BlogPost[] = [
     category: "Growth",
     author: "Vrikso Team",
     date: "2026-07-24",
+    updated: "2026-12-07",
     readMins: 10,
     cover: 0,
     image: "/post-kirana-margins.webp",

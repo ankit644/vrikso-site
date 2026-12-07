@@ -47,10 +47,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: route === "" ? 1 : route === "/blog" ? 0.8 : 0.7,
   }));
 
+  // lastModified must follow `updated`, not `date`: posts get re-verified
+  // prices and rewritten titles long after publication, and pinning lastmod to
+  // the publish date told crawlers those refreshes never happened. For the
+  // same reason these are "monthly", not "yearly" — the old value asked Google
+  // not to come back for a year.
   const postEntries: MetadataRoute.Sitemap = POSTS_BY_DATE.map((post) => ({
     url: `${SITE.url}/blog/${post.slug}`,
-    lastModified: post.date,
-    changeFrequency: "yearly",
+    lastModified: post.updated ?? post.date,
+    changeFrequency: "monthly",
     priority: 0.6,
   }));
 

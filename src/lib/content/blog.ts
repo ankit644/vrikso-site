@@ -56,6 +56,109 @@ export const BLOG_INDEX = {
 
 export const POSTS: BlogPost[] = [
   {
+    slug: "best-super-stockist-software-india",
+    title: "Best Super Stockist Software in India (2026): 8 Options Compared, With Real Prices",
+    metaTitle: "Best Super Stockist Software India 2026: 8 Compared",
+    description:
+      "Distributo, Tradrr, DFIE, LekhaPro, SpireStock, Marg ERP, BUSY and Vrikso compared for Indian super stockists — every price we could verify this week, which three don't publish one at all, and what a 6-staff super stockist actually pays each.",
+    category: "Buyer's Guide",
+    author: "Vrikso Team",
+    date: "2026-12-10",
+    updated: "2026-12-10",
+    readMins: 11,
+    cover: 4,
+    tags: ["super stockist", "distribution software", "buyer's guide", "comparison"],
+    vertical: "distribution",
+    body: [
+      { t: "p", x: "Super stockists sit in an awkward gap. You are not a retailer, so retail billing software is the wrong shape. You are not quite a distributor either — your customers are distributors and sub-stockists who buy on credit, in lorry loads, against allocations from a principal. Most software sold to you was built for the tier below, and most vendors in this category will not tell you what it costs until you give them your phone number." },
+      { t: "p", x: "We build Vrikso, which is one of the eight. So we have done the one thing a vendor comparison can honestly do: gone to every competitor's pricing page this week and written down exactly what we found, including the ones that beat us on price." },
+      { t: "callout", x: "The 30-second answer: if you want a price before a sales call, your real shortlist is short — DFIE, LekhaPro, SpireStock and us publish numbers; Distributo and Tradrr do not. If you are a desktop business with a trained operator, Marg or BUSY remain the deepest. If your distributors and sub-stockists order from phones and your problem is credit and dispatch across a second tier, that is the case we built for." },
+
+      { t: "h2", x: "What makes super stockist software different" },
+      { t: "p", x: "Before comparing anything, be clear about what you're buying for — the tier-two business has requirements the distributor tier simply doesn't." },
+      { t: "ul", items: [
+        "Stock arrives in allocations from a principal, not as free purchases. What you can sell is often capped by what the company released to you this month.",
+        "You despatch to distributors and sub-stockists — businesses with credit limits, not walk-in customers. Party-wise outstanding matters more than daily counter sales.",
+        "One lorry load in often becomes many despatches out, across several godowns and towns, and each needs its own paperwork and e-way bill.",
+        "Claims and schemes run upward to the principal as well as downward to the trade, so the same scheme has two accounting lives.",
+        "Your customers are themselves running salesmen and beats. Software that assumes you sell to shops will mis-model the whole chain.",
+      ] },
+
+      { t: "h2", x: "The pricing problem in this category" },
+      { t: "p", x: "We checked every vendor's own pricing page in a browser on 10 December 2026. Three of the eight don't publish a number. We are not calling that dishonest — enterprise sales works that way — but it does mean 'cheap' and 'expensive' are unknowable until you have sat through a demo, and you should know that before you start." },
+      { t: "table",
+        head: ["Vendor", "Publishes a price?", "What we found"],
+        rows: [
+          ["DFIE", "Yes", "Three editions at ₹10,000, ₹18,000 and ₹25,000"],
+          ["LekhaPro", "Yes", "Pro ₹12,999/year, Enterprise ₹21,000/year, +18% GST at checkout"],
+          ["SpireStock", "Yes", "Per user: Starter ₹499, Growth ₹799, Scale ₹1,799 per user per month (₹399/₹1,499 annually); Enterprise custom"],
+          ["Marg ERP", "Yes", "₹5,550–₹26,000 one-time plus yearly renewal, sold through dealers"],
+          ["BUSY", "Yes", "₹5,000–₹50,000 per 360 days by edition"],
+          ["Vrikso", "Yes", "Free plan, ₹2,999/year or ₹8,999/year"],
+          ["Distributo", "No", "The /pricing page is a lead form — their own FAQ lists 'What is the price of the software?' without answering it inline"],
+          ["Tradrr", "No", "/pricing redirects to /contact; there is no pricing page"],
+        ],
+        cap: "Checked in a rendered browser on 10 December 2026, not by scraping — several of these pages build their prices in JavaScript and look empty to a crawler." },
+
+      { t: "h2", x: "The eight, honestly" },
+      { t: "p", x: "We have limited each description to what the vendor's own site states plus pricing we verified. Where we don't know how deep a feature goes, we say so rather than guess." },
+      { t: "ul", items: [
+        "DFIE — positions itself squarely at stockists and super stockists, with delivery, collection, credit, returns and GST. The only vendor here whose landing page is written for your tier rather than adapted to it. Editions at ₹10,000 / ₹18,000 / ₹25,000, published openly.",
+        "LekhaPro — desktop software installed on your machine, built around lorry loads in from the principal and second-tier despatch out. Pro ₹12,999/year, Enterprise ₹21,000/year (₹15,339 and ₹24,780 after GST), with a 14-day trial. Honest fit if you want desktop ownership with a published price.",
+        "SpireStock — cloud, per user per month, and the most feature-advertised of the small vendors (crate tracking, offline mobile, scheme automation). Pricing is per internal staff member: distributors, retailers and super-stockists on your network are free. Add-ons are separately priced — e-invoicing ₹999/month, WhatsApp API ₹1,499/month plus ₹1 a message, Tally connector ₹4,999 one-time, premium onboarding ₹24,999.",
+        "Distributo — an established FMCG distribution platform with real customer video testimonials and a super stockist page. Field app plus web back office, with Tally integration. No published price.",
+        "Tradrr — explicitly markets to super-stockists and C&F agents with allocations, credit gating, WMS and dispatch, which is the right vocabulary for this tier. No published price; the pricing link goes to a contact form.",
+        "Marg ERP — the desktop incumbent, deepest on batch and expiry, strongest where pharma rules apply. ₹5,550–₹26,000 one-time plus yearly renewal, dealer-sold and dealer-installed. Weakest on field mobility. We compared it against ourselves in [Vrikso vs Marg ERP](/blog/vrikso-vs-marg-erp).",
+        "BUSY — the other desktop stalwart, clear published pricing (₹5,000–₹50,000 per 360 days) and a genuine scheme engine. Same one-PC architecture constraint as Marg.",
+        "Vrikso — ours. Cloud, free plan, then ₹2,999 or ₹8,999 a year for the whole business rather than per user. Our [super stockist page](/super-stockist-software) shows the actual screens. Honest losses below.",
+      ] },
+
+      { t: "h2", x: "What a real super stockist actually pays" },
+      { t: "p", x: "List prices mislead when the models differ, so here is the same business costed against each: a super stockist with six internal staff — two in billing, two in the godown, one accounts, one owner — supplying roughly forty distributors and sub-stockists." },
+      { t: "table",
+        head: ["Vendor", "Model", "Year one for 6 staff"],
+        rows: [
+          ["Vrikso Business", "Per business, 10 users included", "₹8,999"],
+          ["DFIE", "Per edition", "₹10,000–₹25,000 depending on edition"],
+          ["LekhaPro Pro", "Per year, desktop", "₹15,339 incl. GST"],
+          ["BUSY", "Per 360 days by edition", "₹5,000–₹50,000"],
+          ["Marg ERP", "One-time + renewal", "₹5,550–₹26,000 + GST, then yearly renewal"],
+          ["SpireStock Growth", "Per internal user per month", "6 × ₹799 × 12 ≈ ₹57,528, before add-ons"],
+          ["Distributo", "Not published", "Unknown until you take the call"],
+          ["Tradrr", "Not published", "Unknown until you take the call"],
+        ],
+        cap: "Our arithmetic from the published rates above, December 2026. SpireStock's annual billing lowers Growth to ₹399–₹1,499 per user depending on tier, and genuinely does not charge for the distributors on your network — read their page rather than our summary before deciding." },
+      { t: "p", x: "The honest reading of that table: per-user pricing is not a trick, it just scales with your team. If you have two office staff, SpireStock is inexpensive. At six it costs several times what a per-business plan does, and at fifteen the gap is large. Pick the model that matches how your team will actually grow." },
+
+      { t: "h2", x: "Where we lose" },
+      { t: "ul", items: [
+        "Batch, expiry and pharma depth — Marg and SWIL are genuinely deeper, and if you handle medicines you should buy one of them, not us.",
+        "Offline working. Marg, BUSY and LekhaPro run with no internet at all. We need a connection, and in a godown with poor signal that matters.",
+        "Statutory accounting. We produce business reports, not a trial balance; most of this list integrates with Tally for exactly that reason. See [Vrikso vs TallyPrime](/blog/vrikso-vs-tally).",
+        "Age. Distributo has years of named FMCG customers on video. We don't yet, and you should weigh that.",
+      ] },
+
+      { t: "h2", x: "How to choose, in four questions" },
+      { t: "ul", items: [
+        "Will a trained operator sit at one PC all day, or do your people move between godown, counter and market? That single answer eliminates half this list.",
+        "Do you handle medicines or heavy batch-and-expiry stock? If yes, go to Marg or SWIL first and treat everything else as secondary.",
+        "How many internal staff will touch the system in two years? Under three, per-user pricing is cheap. Over six, per-business pricing wins clearly.",
+        "Do you want to know the price before a sales call? That alone shortens this list to five.",
+      ] },
+
+      { t: "h2", x: "Frequently asked questions" },
+      { t: "faq", items: [
+        { q: "What is super stockist software?", a: "Software for the tier that supplies distributors and sub-stockists rather than retail counters. It handles allocations received from a principal, second-tier despatch across godowns, party-wise credit and outstanding for distributor customers, e-way bills on every movement, and claims running both upward to the company and downward to the trade." },
+        { q: "Which software should a small super stockist in India use?", a: "If you want published pricing and your team works from phones, Vrikso (free, then ₹2,999–₹8,999 a year for the business) or DFIE (₹10,000–₹25,000 by edition) are the straightforward starting points. If you need deep batch and expiry handling — especially pharma — Marg ERP is the specialist. If you prefer desktop software you install and own, LekhaPro publishes ₹12,999–₹21,000 a year." },
+        { q: "How much does super stockist software cost in India?", a: "For the ones that publish, roughly ₹5,000 to ₹25,000 a year for per-business or per-edition plans, with Vrikso's free tier at the bottom and BUSY's top edition reaching ₹50,000 per 360 days. Per-user cloud pricing works differently: SpireStock starts at ₹499 per internal user per month, so a six-person office lands near ₹57,000 a year. Distributo and Tradrr do not publish prices." },
+        { q: "Is there free super stockist software?", a: "Vrikso has a genuinely free plan you can run a real business on, with paid plans when you need more users. Several competitors offer 14-day trials — LekhaPro and SpireStock both do — but a trial is not a free plan. Be careful with anything advertised as permanently free with no published paid tier; the cost usually appears later as per-feature charges." },
+        { q: "Do I need different software as a super stockist than as a distributor?", a: "Usually yes, in one specific way: your customers buy on credit as businesses, and your stock arrives as allocations rather than open purchases. Distributor software that models retail counters will handle your billing but mis-handle your credit exposure and your claims. Check that whatever you buy models a distributor as a party with a credit limit, not as a shop." },
+        { q: "Can super stockist software work with Tally?", a: "Most of this list integrates with Tally in some form — Distributo and SpireStock both advertise it, SpireStock as a ₹4,999 one-time connector. That is the normal Indian setup: operational software for orders, dispatch and credit, with Tally kept as the book of record for your CA." },
+      ] },
+      { t: "p", x: "If you are weighing the wider distribution market rather than this tier specifically, our [best distribution management software guide](/blog/best-distribution-management-software-india) covers it, and the [FMCG-specific comparison](/blog/best-fmcg-distribution-software-india) goes deeper on schemes and claims. To see what the screens actually look like for a super stockist, our [super stockist software page](/super-stockist-software) uses real screenshots, and you can [try it free](/distribution) without talking to anyone." },
+    ],
+  },
+  {
     slug: "vrikso-vs-tally",
     title: "Vrikso vs TallyPrime (2026): We Are Not an Accounting System, and That's the Point",
     metaTitle: "Vrikso vs Tally 2026: ₹750/mo vs ₹0, Honest Verdict",
@@ -605,7 +708,7 @@ export const POSTS: BlogPost[] = [
         { q: "What is the difference between FMCG distribution software and a DMS?", a: "Distribution software runs your own business — orders, schemes, godown, GST billing, collections. An enterprise DMS such as Bizom, Botree or FieldAssist is bought by an FMCG brand to monitor secondary sales across its whole distributor network; you might use one because a company mandates it. Their pricing is quoted per deployment with implementation costs in lakhs, so they are not a realistic alternative for a distributor shopping for themselves." },
         { q: "Can FMCG distribution software run without a computer?", a: "Yes, if it is cloud-native. Vrikso runs entirely in the browser on the phones your team already carries, with a laptop optional. Desktop products — Marg ERP 9+, BUSY 21, SwilERP, TallyPrime — require a Windows PC as the system of record, and their mobile apps are companions to it rather than replacements." },
       ] },
-      { t: "p", x: "Every list like this one is written by somebody with an interest, ours included. So treat it as a shortlist, not a verdict: pick the two that match how your business is actually operated, put your own catalogue, three real retailers and one live scheme into each, and run them for a week. If one of those two is [Vrikso, the trial is free](/fmcg-distributor-app) and we will load your companies and beats for you — send the product list on WhatsApp and it is ready the same day." },
+      { t: "p", x: "Every list like this one is written by somebody with an interest, ours included. So treat it as a shortlist, not a verdict: pick the two that match how your business is actually operated, put your own catalogue, three real retailers and one live scheme into each, and run them for a week. If one of those two is [Vrikso, the trial is free](/fmcg-distributor-app) and we will load your companies and beats for you — send the product list on WhatsApp and it is ready the same day. Supplying distributors rather than retail counters? See [best super stockist software in India](/blog/best-super-stockist-software-india)." },
     ],
   },
   {
@@ -685,7 +788,7 @@ export const POSTS: BlogPost[] = [
         { q: "What is the best alternative to Marg ERP?", a: "If Marg is too complex for an owner-operator, Vyapar. If it's too desk-bound for a team across market and godown, a cloud platform like Vrikso — one live system on every phone, published pricing, no dealer or AMC. If you want desktop but a different dealer network, BUSY or SWIL. Our full breakdown is in [Marg ERP alternatives](/blog/marg-erp-alternatives)." },
         { q: "How much does a DMS cost in India?", a: "Enterprise DMS platforms don't publish pricing; mid-size deployments are typically quoted in tens of thousands of rupees per month plus implementation fees that run into lakhs. Distributor-side software is far cheaper: Marg ≈ ₹16,000 in year one via a dealer, Vrikso ₹0–₹8,999/year published, Vyapar ≈ ₹4,000–₹5,000/year." },
       ] },
-      { t: "p", x: "Every list like this one has an author with an interest — including ours. So don't trust any of them blindly, ours included: shortlist two tools from the right row of the table, put your own products and three real retailers into each, and run them for a week. If one of those two is [Vrikso, the trial is free and takes an afternoon](/distribution) — send us your product list on WhatsApp and we'll load it for you." },
+      { t: "p", x: "Every list like this one has an author with an interest — including ours. So don't trust any of them blindly, ours included: shortlist two tools from the right row of the table, put your own products and three real retailers into each, and run them for a week. If one of those two is [Vrikso, the trial is free and takes an afternoon](/distribution) — send us your product list on WhatsApp and we'll load it for you. If you supply distributors rather than retailers, we compare this tier separately in [best super stockist software](/blog/best-super-stockist-software-india)." },
     ],
   },
   {

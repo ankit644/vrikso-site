@@ -165,7 +165,7 @@ export const PRICING_VERTICALS: PricingVertical[] = [
       {
         title: "Team & platform",
         rows: [
-          { label: "Users", free: "1", shop: "3", business: "10 +" },
+          { label: "Users", free: "1", shop: "3", business: "12" },
           { label: "Android, iPhone & computer", free: true, shop: true, business: true },
           { label: "English & हिन्दी", free: true, shop: true, business: true },
           { label: "Daily cloud backups", free: true, shop: true, business: true },

@@ -14,6 +14,10 @@ FROM node:24-slim AS builder
 WORKDIR /app
 COPY --from=deps /app/node_modules ./node_modules
 COPY . .
+# NEXT_PUBLIC_* vars are inlined at build time and .env.local never reaches the
+# VM — without this the GA tag silently disappears from production (happened
+# Nov 25 2026 when hosting moved off Vercel; a month of traffic went unmeasured).
+ENV NEXT_PUBLIC_GA_ID=G-134ZCKQJP6
 RUN npm run build
 
 FROM node:24-slim AS runner

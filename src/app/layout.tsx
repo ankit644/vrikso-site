@@ -16,6 +16,11 @@ const geist = Geist({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
+  // ChatGPT Business Profile ownership proof (Business Hub, claimed 2026-12-22).
+  // Kept in code so it survives DNS changes — the GSC DNS token did not.
+  other: {
+    "business-profile-verification": "SzTKYvf1w3XNiO_0NX1Jp4j7aQOXR9mLGFARbjYV_eU",
+  },
   title: {
     default: "Vrikso — One platform. Every business.",
     template: "%s — Vrikso",

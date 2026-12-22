@@ -56,6 +56,93 @@ export const BLOG_INDEX = {
 
 export const POSTS: BlogPost[] = [
   {
+    slug: "best-restaurant-billing-software-india",
+    title: "Best Restaurant Billing Software in India (2026): 9 Options, Real Prices, Honest Verdict",
+    metaTitle: "Best Restaurant Billing Software India 2026: 9 Picks",
+    description:
+      "Petpooja, Posist (Restroworks), Gofrugal ServeEasy, TMBill, QueueBuster, DotPe, SOBOS, BillRaja and Vrikso compared for Indian restaurants — every price checked on the vendor's own page in December 2026, which four don't publish one at all, and what a 20-table dinner service actually needs.",
+    category: "Buyer's Guide",
+    author: "Vrikso Team",
+    date: "2026-12-22",
+    updated: "2026-12-22",
+    readMins: 12,
+    cover: 2,
+    tags: ["restaurant billing software", "restaurant POS", "buyer's guide", "comparison"],
+    vertical: "restaurant",
+    body: [
+      { t: "p", x: "Rankings of restaurant billing software are a strange genre: almost every one you'll find is written by a software vendor, on the vendor's own blog, with the vendor at number one. We build Vrikso, we are one of the nine below, and this page lives on our blog — so we are part of that genre too. What we can do differently is the homework: we opened every vendor's pricing page in a real browser this week and wrote down exactly what it said, including the four that wouldn't give us a number at all." },
+      { t: "p", x: "That last part matters more in restaurants than anywhere else. In this category the two biggest names — Petpooja and Posist — sit at opposite ends of a pricing-transparency spectrum, and most of the field in between makes you book a demo before you learn what a licence costs. If you only take one thing from this page, take the table below." },
+      { t: "callout", x: "The 30-second answer: a single dine-in restaurant that wants the industry default should shortlist Petpooja and budget roughly ₹12,000 a year plus add-ons. A chain with ten-plus outlets talks to Restroworks (Posist) and negotiates. A dhaba or small cafe that just needs GST bills can start at ₹99 a month with BillRaja. And if your real problem is the floor — waiters on their own phones, a kitchen board instead of shouted orders, khata for regulars — that is the case we built Vrikso for: free to start, ₹2,999 a year after that." },
+
+      { t: "h2", x: "What restaurant billing actually involves" },
+      { t: "p", x: "Billing a restaurant is not billing a shop with a food menu. Before comparing prices, be clear what the software has to do on a busy Saturday night — we wrote a full [7-point checklist](/blog/restaurant-pos-software-india-buyers-guide) for judging any POS, but the short version:" },
+      { t: "ul", items: [
+        "The floor, the kitchen and the counter must share one system — a waiter punches an order, the kitchen sees a KOT instantly, and the bill already knows what the table ordered.",
+        "Zomato and Swiggy orders have to land somewhere sensible. The best systems integrate directly; the worst leave a tablet on the counter that someone re-types from. Commission tracking decides whether you ever learn [what delivery actually costs you](/blog/zomato-swiggy-commission-rates-2026).",
+        "GST on restaurant bills is its own small world — most standalone restaurants bill 5% without input credit, composition businesses differ, and the bill format has to be right. Confirm your category with your CA; the software should handle whichever you are.",
+        "The true cost includes hardware. A quoted licence that needs a billing terminal, a KOT printer and an onboarding visit is a different price than the same number running on phones your staff already own.",
+        "Khata, splits and part-payments — regulars run tabs, groups split four ways, and someone always pays half cash, half UPI.",
+      ] },
+
+      { t: "h2", x: "Prices, verified in December 2026" },
+      { t: "p", x: "Every row below was read off the vendor's own pricing page in a rendered browser on 22 December 2026. Four of the nine publish no price at all — not a crime, enterprise sales works that way, but you should know before you give out your phone number. Where a page leaves something unstated, we say so rather than guess." },
+      { t: "table",
+        head: ["Software", "Publishes a price?", "What we found"],
+        rows: [
+          ["Petpooja", "Yes", "Base plan ₹12,000 ex-tax; Operations add-on ₹20,000–₹30,000; Marketing add-on ₹10,000–₹30,000. The page does not state a billing period and calls plans 'indicative' — it is widely quoted per outlet per year; confirm on the call"],
+          ["Gofrugal ServeEasy", "Yes", "On-premise ₹8,999 / ₹14,999 / ₹24,999 per year; cloud ₹5,000 (Basic) or ₹11,000 (Elite) per store per year, additional user ₹5,000, onboarding extra"],
+          ["SOBOS", "Yes", "₹49,990 one-time (or ₹4,999 × 10 months); 1 year of updates included, support after year one 'price on request'; hardware not included"],
+          ["BillRaja", "Yes", "Free (35 invoices/month, 5 customers); Pro ₹99/month; Enterprise ₹199/month, GST included — QR menu only on paid plans"],
+          ["Vrikso", "Yes", "Free plan; Shop ₹2,999/year; Business ₹8,999/year, 10 users included"],
+          ["Restroworks (Posist)", "No", "The pricing page is a 'build your quote' form — enterprise-style, estate-by-estate pricing"],
+          ["TMBill", "No", "The pricing page says 'full page coming soon' — no number published at the time of checking"],
+          ["QueueBuster", "No", "Plan cards exist but carry no figures; the page leads to 'Request a Quote'. 15-day free trial"],
+          ["DotPe", "No", "No pricing page exists on the site at all"],
+        ],
+        cap: "All checked in a rendered browser on 22 December 2026 — several of these pages build prices in JavaScript and look empty to a crawler. Vendor pages change; treat any undated comparison as fiction." },
+
+      { t: "h2", x: "The nine, and who each one is actually for" },
+      { t: "ul", items: [
+        "Petpooja — the default answer, and deservedly the name you'll hear most. The largest install base in Indian restaurants, direct Zomato/Swiggy/ONDC integrations, and a genuine add-on ecosystem (payroll, invoicing, marketing). The buying caution is the same as its strength: the base plan is only the start, and the add-on suites are where the quoted ₹12,000 becomes ₹30,000–₹50,000. Price the stack you'll actually run, not the brochure number.",
+        "Restroworks (Posist) — the enterprise choice, built for chains that think in estates, central kitchens and franchise reporting. If you run ten-plus outlets it belongs on your shortlist; if you run one restaurant it is not priced or shaped for you, and they will tell you so themselves.",
+        "Gofrugal ServeEasy — the inventory specialist, now part of Zoho Corp. Recipe-level stock deduction and food costing deeper than anything else at its price, with published numbers and a 30-day trial. The trade-off is that it is desktop-rooted ERP software: expect an implementation, not an afternoon setup.",
+        "TMBill — a restaurant operating system from Pune with a full front-of-house/kitchen/back-office suite and aggregator integrations. Its pricing page currently says 'full page coming soon', which is a pity — it was historically one of the more affordable full POS options. Ask directly and compare the quote against this table.",
+        "QueueBuster — a capable Android-first mobile POS that serves restaurants alongside retail. Good hardware flexibility and a 15-day trial, but pricing is quote-only and the restaurant depth (recipe costing, aggregator reconciliation) is thinner than the specialists.",
+        "DotPe — the QR-ordering and WhatsApp-commerce player that grew out of contactless menus. Strong if your model is counter-service or digital ordering first; it is not primarily a table-service POS, and there is no pricing page to check.",
+        "SOBOS — the one-time-purchase option: ₹49,990 and the software is yours, with vernacular (Hindi/Telugu) setup support. The ownership pitch is real but do the arithmetic: ₹49,990 buys more than five years of most cloud plans, year-two updates are 'price on request', and hardware is extra. It suits an owner who hates subscriptions and plans to run unchanged for years.",
+        "BillRaja — the cheapest real option in the category: ₹99 a month, GST included, with a QR menu and table billing in an Android-first app. Honest caveats: the free plan's 35 invoices a month is a day's billing for a real restaurant, so treat it as paid-from-day-one, and it is a billing app with a restaurant mode rather than a floor-and-kitchen POS — judge it against the checklist before trusting a dinner rush to it.",
+        "Vrikso — ours. Runs on the phones your team already owns: waiters punch orders at the table, the kitchen runs a live board instead of printed KOTs, khata and part-payments are built in, every screen works in Hindi, and aggregator orders are logged with commission per order so [reconciliation](/blog/zomato-swiggy-reconciliation-for-restaurants) stops being archaeology. Free to start, ₹2,999 a year for Shop, ₹8,999 for Business. The [restaurant page](/restaurant) shows the actual screens.",
+      ] },
+
+      { t: "h2", x: "Where we lose, plainly" },
+      { t: "ul", items: [
+        "Direct aggregator integration. Petpooja, Posist and TMBill pull Zomato/Swiggy orders in automatically; on Vrikso you punch an aggregator ticket with the order ID and the commission is tracked from there. At high delivery volume, that manual step is a real cost — if you are delivery-first, weight this heavily.",
+        "Offline mode. Desktop products and SOBOS keep billing when the internet dies; we need a connection. A hotspot on the owner's phone is the practical workaround, but it is a workaround.",
+        "Recipe-level food costing. Gofrugal deducts ingredients per dish sold and costs your menu; we track stock at item level. A kitchen obsessed with food-cost percentage will find Gofrugal deeper.",
+        "Hardware ecosystem. Petpooja's world of certified terminals, kiosks and customer displays does not exist for us — by design, since we run on your own phones, but if you want a kiosk, that's not us.",
+      ] },
+
+      { t: "h2", x: "How to choose in three questions" },
+      { t: "ul", items: [
+        "What share of revenue is Zomato/Swiggy? Above roughly a third, direct aggregator integration stops being optional — shortlist Petpooja or TMBill and verify the integration live in the demo. Below it, the floor matters more than the feed.",
+        "Who bills, and on what? If the answer is 'one cashier at one counter terminal', most products here work and price decides. If waiters take orders at tables, insist on seeing a waiter's phone and the kitchen screen in the same demo — that link is the whole game.",
+        "What is the all-in year-one number? Licence plus add-ons plus hardware plus onboarding plus AMC. Make every vendor state it in writing. Four of the nine above won't publish even the licence — walk into those conversations knowing the published alternatives.",
+      ] },
+
+      { t: "h2", x: "Frequently asked questions" },
+      { t: "faq", items: [
+        { q: "What is the best restaurant billing software in India?", a: "For most single restaurants, Petpooja is the sensible default — the largest install base and direct aggregator integrations, at roughly ₹12,000 a year ex-tax before add-ons. Chains should talk to Restroworks (Posist). Budget operations can start at ₹99 a month with BillRaja. If waiters taking orders on their own phones, a live kitchen board and khata matter more than aggregator plumbing, Vrikso is free to start and ₹2,999 a year after." },
+        { q: "How much does restaurant billing software cost in India?", a: "Verified on vendors' own pages on 22 December 2026: BillRaja ₹99–₹199 a month; Vrikso free, then ₹2,999–₹8,999 a year; Gofrugal ServeEasy ₹5,000–₹11,000 per store per year on cloud, or ₹8,999–₹24,999 a year on-premise; Petpooja ₹12,000 ex-tax for the base plan plus ₹10,000–₹30,000 per add-on suite; SOBOS ₹49,990 one-time. Posist, TMBill, QueueBuster and DotPe publish no price — expect a sales call." },
+        { q: "What billing software do most restaurants in India use?", a: "Petpooja has the largest install base among organised standalone restaurants, with Posist (Restroworks) strongest among chains. A long tail of restaurants still bills on generic apps or paper. Popularity is a real signal — your staff may already know the system — but check the add-on arithmetic and the contract before assuming the default is the cheapest." },
+        { q: "Is there free restaurant billing software in India?", a: "Genuinely free options exist with honest limits. Vrikso's free plan runs a real small restaurant — tables, KOT board, GST bills, khata — with no invoice cap. BillRaja's free tier allows 35 invoices a month and 5 customers, which a working restaurant exhausts in a day or two, so treat it as a trial. Most other vendors offer time-limited trials (Gofrugal 30 days, QueueBuster 15) rather than free plans." },
+        { q: "Do I need a POS machine, or can I bill from a phone?", a: "You no longer need dedicated hardware to run a restaurant. Vrikso runs entirely in the browser on your team's phones and any old tablet becomes the kitchen board; BillRaja and QueueBuster are Android-first; Petpooja runs on standard Windows machines and Android devices. Dedicated billing terminals, KOT printers and customer displays are conveniences that earn their cost at high volume — not prerequisites." },
+        { q: "Which restaurant billing software works offline?", a: "Petpooja, Gofrugal ServeEasy and SOBOS run locally and keep billing through an internet outage, syncing when the line returns. Cloud-first products — Vrikso, BillRaja, DotPe — need a connection, with a phone hotspot as the practical fallback. If your area's internet is genuinely unreliable, make offline mode a hard requirement and ask the vendor to demonstrate it with the Wi-Fi off." },
+        { q: "What is the difference between restaurant billing software and a restaurant POS?", a: "In practice the terms are used interchangeably in India, but there is a real distinction. Billing software makes GST-correct bills and tracks payments. A full POS also runs the operation — table management, KOTs to the kitchen, aggregator order flow, inventory. BillRaja sits at the billing end; Petpooja, Posist, TMBill and Vrikso are operations systems; Gofrugal extends further into inventory and food costing. Buy for the operation you run, not the label." },
+      ] },
+      { t: "p", x: "If you are still planning the restaurant itself, start with the [licence list](/blog/licenses-required-to-open-restaurant-india) and, for delivery-first models, the [cloud kitchen playbook](/blog/how-to-start-cloud-kitchen-india) — and before signing with any vendor here, run them through the [7-point POS checklist](/blog/restaurant-pos-software-india-buyers-guide). The broader billing field beyond restaurants is compared in [best billing software in India](/blog/best-billing-software-india). And to see what a dinner service looks like when the floor, the kitchen and the counter share one system on the phones you already own, the [Vrikso restaurant page](/restaurant) uses real screenshots — the free plan is the demo." },
+    ],
+  },
+  {
     slug: "best-billing-software-india",
     title: "Best Billing Software in India (2026): 9 Options, Real Prices, Honest Verdict",
     metaTitle: "Best Billing Software India 2026: 9 Compared, Real Prices",
@@ -1846,6 +1933,7 @@ export const POSTS: BlogPost[] = [
     category: "Playbooks",
     author: "Vrikso Team",
     date: "2026-07-26",
+    updated: "2026-12-22",
     readMins: 10,
     cover: 4,
     image: "/post-cloud-kitchen.webp",
@@ -1892,7 +1980,7 @@ export const POSTS: BlogPost[] = [
       { t: "p", x: "Category choice is the highest-leverage decision after capital. Biryani, generic North Indian and Chinese are brutally saturated in the metros — established brands with review counts you can't match own the top of every search. The open ground in 2026: regional cuisines with proof of demand and thin supply, health-positioned menus with genuine repeat behaviour, dessert and beverage add-on brands with high margins, and — most interestingly — tier-2 cities, where the market is growing at the national 25–28% clip but the competition is a fraction of Bengaluru's. Run the test yourself: search your intended category on the apps in your intended pin code and count who you're up against and their ratings. That half-hour is worth more than any market report." },
       { t: "h2", x: "The 90-day launch plan" },
       { t: "ul", items: [
-        "Days 1–30: lock the menu at 12–20 items that share ingredients and survive 25 minutes in a box; file FSSAI and GST; fit out the kitchen; get a [POS that pulls both aggregators into one screen](/blog/restaurant-pos-software-india-buyers-guide) from day one.",
+        "Days 1–30: lock the menu at 12–20 items that share ingredients and survive 25 minutes in a box; file FSSAI and GST; fit out the kitchen; get a [POS that pulls both aggregators into one screen](/blog/restaurant-pos-software-india-buyers-guide) from day one — we compared the whole field with verified prices in [best restaurant billing software](/blog/best-restaurant-billing-software-india).",
         "Days 31–60: soft launch on one platform; obsess over ratings, prep times and packaging failures; fix the menu ruthlessly — kill anything that travels badly or returns badly.",
         "Days 61–90: go live on the second platform; start measured ad spend against a weekly budget; begin the direct channel early — a QR and WhatsApp number in every single box, because every regular you move off the apps is commission you stop paying forever.",
       ] },
@@ -1915,6 +2003,7 @@ export const POSTS: BlogPost[] = [
     category: "Buyer's Guide",
     author: "Vrikso Team",
     date: "2026-07-18",
+    updated: "2026-12-22",
     readMins: 8,
     cover: 0,
     image: "/post-restaurant-pos.webp",
@@ -1940,7 +2029,7 @@ export const POSTS: BlogPost[] = [
       { t: "h2", x: "7. What is the true monthly cost?" },
       { t: "p", x: "Add it all up: the licence, per-device charges, the printer and hardware you're forced to buy, the setup fee, and the AMC for support. A clear monthly price that runs on phones you already own almost always beats a 'cheap' licence that needs a counter full of hardware to work." },
       { t: "callout", x: "Score each POS out of 7. Anything that fails on the floor-kitchen-bill link, waiter speed, or offline mode should be off your list — those three decide whether tonight's dinner rush runs smoothly or falls apart." },
-      { t: "p", x: "The best restaurant POS is the one your staff forget they are using. They seat guests, punch orders and settle bills the way they always have — only now the kitchen never misses a ticket, the bill is always right, and by closing time you know exactly what the night earned." },
+      { t: "p", x: "The best restaurant POS is the one your staff forget they are using. They seat guests, punch orders and settle bills the way they always have — only now the kitchen never misses a ticket, the bill is always right, and by closing time you know exactly what the night earned. Ready to compare actual products against this checklist? We priced the whole field — Petpooja, Posist, Gofrugal and six others — in [best restaurant billing software in India](/blog/best-restaurant-billing-software-india)." },
     ],
   },
   {

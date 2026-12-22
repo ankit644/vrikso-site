@@ -56,6 +56,68 @@ export const BLOG_INDEX = {
 
 export const POSTS: BlogPost[] = [
   {
+    slug: "vrikso-vs-mybillbook",
+    title: "Vrikso vs myBillBook (2026): Read the Plan Table Before the Price Tag",
+    metaTitle: "Vrikso vs myBillBook 2026: Prices & Honest Verdict",
+    description:
+      "myBillBook Plus is ₹3,490 a year for one user; Vrikso Shop is ₹2,999 for three. But the real comparison is tier structure: what myBillBook gates behind Pro Max, what we don't do at all (e-way bills), and which shape fits a shop with staff. Prices verified 22 December 2026.",
+    category: "Buyer's Guide",
+    author: "Vrikso Team",
+    date: "2026-12-22",
+    updated: "2026-12-22",
+    readMins: 9,
+    cover: 0,
+    tags: ["mybillbook", "billing software", "buyer's guide", "comparison"],
+    vertical: "billing",
+    body: [
+      { t: "p", x: "myBillBook is the closest-priced competitor we have, and probably the best-marketed billing app in India — a crore-plus businesses claimed, slick invoice themes, a polished mobile app. We build Vrikso, so read this the way you'd read any vendor's comparison: trust the verifiable parts, weigh the opinions. Every price here was read off myBillBook's own pricing page in a rendered browser on 22 December 2026." },
+      { t: "p", x: "The headline numbers look almost identical — their Plus plan at ₹3,490 a year, our Shop plan at ₹2,999. The real differences are structural, and they run in both directions: things myBillBook gates behind its top tier, and things we simply don't do. This page is mostly about making both visible before you pay anyone." },
+      { t: "callout", x: "The 30-second answer: a single counter that wants barcode-scanning POS billing, branded invoice themes and WhatsApp marketing campaigns is myBillBook's home ground — buy it there. A business where three people work the system — a counter, a godown, an owner who checks from anywhere, or salesmen in the field — is ours: ₹2,999 a year includes 3 users, and our top plan has a published price instead of a sales call. If you generate e-way bills in volume, read the honest part below: they do it in-app (top tier), we don't do it at all." },
+
+      { t: "h2", x: "The prices, verified" },
+      { t: "table",
+        head: ["Plan", "Price (22 Dec 2026)", "Users", "The catch to know"],
+        rows: [
+          ["myBillBook Plus", "₹3,490/yr (list ₹4,833; ₹403/mo monthly)", "1 user + 1 CA", "No desktop app; 1 business"],
+          ["myBillBook Pro", "₹3,990/yr (list ₹7,982; ₹665/mo monthly)", "1 user + 1 CA", "Adds desktop app, unlimited godowns, 500 marketing messages/yr"],
+          ["myBillBook Pro Max", "'Starts at' ₹570/mo billed annually — final price via sales", "3 users, 2 businesses", "E-way bills, e-invoicing, POS billing, recurring billing and Tally export all sit HERE"],
+          ["Vrikso Free", "₹0", "1 user", "Full features, your real business, no trial clock"],
+          ["Vrikso Shop", "₹2,999/yr (₹349/mo monthly)", "3 users", "No e-way bill generation — see below"],
+          ["Vrikso Business", "₹8,999/yr (₹999/mo monthly)", "10 users (+₹999/yr each after)", "Published price, no sales call"],
+        ],
+        cap: "myBillBook figures from mybillbook.in's pricing page in a rendered browser, 22 December 2026 — note their own FAQ quotes 'starts at ₹349/month' against a page showing ₹291/month effective, so always screenshot the page you bought from. A 7-day money-back guarantee applies to their paid plans." },
+      { t: "p", x: "The structural point: myBillBook's lower tiers are genuinely single-user — one person plus your CA. The moment a second person needs to bill, or you need e-way bills, e-invoicing or POS mode, you are in Pro Max territory, where the page says 'starts at' and the final number comes from a salesperson. Our equivalent jump is Shop to Business, and both ends of it are printed on [the pricing page](/pricing)." },
+
+      { t: "h2", x: "Where myBillBook genuinely beats us" },
+      { t: "ul", items: [
+        "E-way bills and e-invoicing, in-app. Pro Max generates both; Vrikso generates neither — our customers who need e-way bills make them on the government portal. If you dispatch across state lines daily, this single line may decide the comparison, and honestly, toward them.",
+        "Barcode retail. Scan-to-bill POS checkout, barcode label printing on a label printer — a kirana or garment counter built around a scanner gets a complete answer from myBillBook. We don't do barcode-driven billing.",
+        "Marketing and loyalty. WhatsApp/SMS campaigns, an online catalogue, loyalty points — a genuine marketing layer. We send bills and payment reminders on WhatsApp; we don't run campaigns.",
+        "Invoice aesthetics. Brand fonts, colours, themed templates for thermal, A4 and A5. Our invoices are clean and GST-correct; theirs are prettier, and for some businesses that matters.",
+        "Native apps and scale. Android and iOS apps plus a desktop app (Pro and up), and an install base our size of company can only respect.",
+      ] },
+
+      { t: "h2", x: "Where the shapes differ" },
+      { t: "p", x: "Feature lists converge; shapes don't. myBillBook is a billing app that grew features — excellent at the counter transaction, with credit limits and reminders attached. Vrikso is a team system that includes billing: the salesman books orders in the market, the godown picks them, the counter bills, khata and ageing chase the money, and the owner watches it live — the same ₹2,999 covering all three users. We also run [restaurant floors](/restaurant) with KOTs and tables, and [jewellery counters](/jewellery-software) with tags and schemes, because different trades need different days, not different invoice templates." },
+      { t: "ul", items: [
+        "If your business is one person at one counter, myBillBook's polish wins and we'd say so.",
+        "If your week includes 'the godown billed the wrong rate', 'the salesman's orders came by phone call' or 'who let the udhaar cross fifty thousand?', the per-user tier ladder is the wrong shape — those are team problems, and teams are what we price for.",
+        "Both of us need the internet. Neither is the answer for a shop that bills through power cuts on a desktop — that's [Tally or BUSY territory](/blog/tally-alternatives-india).",
+      ] },
+
+      { t: "h2", x: "Frequently asked questions" },
+      { t: "faq", items: [
+        { q: "Is Vrikso an alternative to myBillBook?", a: "Yes, with a shape difference. Both are cloud GST billing systems with stock, party ledgers, credit tracking and WhatsApp sharing. myBillBook is strongest as a single-user counter app with barcode POS and marketing tools; Vrikso is priced per business — ₹2,999 a year includes 3 users — and adds field ordering, godown workflows and restaurant/jewellery modes. The free Vrikso plan is a real plan, not a trial, so you can compare with your own data before paying either of us." },
+        { q: "How much does myBillBook cost in 2026?", a: "Verified on their pricing page on 22 December 2026: Plus ₹3,490 a year (list ₹4,833), Pro ₹3,990 a year (list ₹7,982), both single-user plus a CA login. Pro Max — the tier with e-way bills, e-invoicing, POS billing and 3 users — is quoted 'starts at ₹570 a month billed annually' with the final price through sales. Monthly billing costs more (₹403/₹665). A 7-day money-back guarantee applies." },
+        { q: "Is myBillBook free?", a: "No — it offers a free trial for new users rather than a free-forever plan, and paid plans carry a 7-day money-back guarantee. If you want a genuinely free plan to run a real business on, Vrikso's free tier (1 user, full features) and Swipe's free tier (unlimited watermarked invoices) are the real options in this category." },
+        { q: "Does myBillBook have e-way bills?", a: "Yes — unlimited e-way bill generation, but only in the Pro Max plan, which is sales-quoted from ₹570 a month billed annually. The cheaper Plus and Pro tiers do not include it. Vrikso does not generate e-way bills at all; our customers who need them use the government portal. If e-way bills are a daily requirement, price myBillBook Pro Max against Vyapar Gold (₹4,319 a year, unlimited e-way bills) rather than against us." },
+        { q: "Which is better for a shop with staff — myBillBook or Vrikso?", a: "Count the logins. myBillBook Plus and Pro are one user plus a CA; a second biller means Pro Max, quoted through sales. Vrikso Shop at ₹2,999 a year includes 3 users with roles — counter, godown, owner — and Business at ₹8,999 includes 10. For a genuinely one-person shop myBillBook is excellent; from the second staff member onward, per-business pricing almost always lands cheaper, and the published number saves you the negotiation." },
+        { q: "What about myBillBook vs Vyapar?", a: "They are near-substitutes at near-identical prices — Vyapar ₹3,959–₹4,319 a year after discount, myBillBook ₹3,490–₹3,990. Vyapar's edge: a real free tier, an offline desktop app, and e-way bills from the Gold tier at a published price. myBillBook's edge: slicker mobile experience and the marketing/loyalty layer. We compared the whole field, both of them included, in [best billing software in India](/blog/best-billing-software-india)." },
+      ] },
+      { t: "p", x: "This is the fourth in our comparison series, alongside [Vrikso vs Vyapar](/blog/vrikso-vs-vyapar), [Vrikso vs TallyPrime](/blog/vrikso-vs-tally) and [Vrikso vs Marg ERP](/blog/vrikso-vs-marg-erp). If you're a wholesaler, the credit-and-ageing angle is covered in [best wholesale billing software](/blog/best-wholesale-billing-software-india). And the cheapest honest way to settle this particular comparison: run your shop on [our free plan](/billing) for a week alongside their trial, and keep whichever your staff stops complaining about first." },
+    ],
+  },
+  {
     slug: "tally-alternatives-india",
     title: "Tally Alternatives in India (2026): 7 Options, Real Prices, and Who Should Actually Switch",
     metaTitle: "Tally Alternatives India 2026: 7 Options, Real Prices",
@@ -273,7 +335,7 @@ export const POSTS: BlogPost[] = [
       { t: "ul", items: [
         "Vyapar — the default for an owner-operated counter, and genuinely good at it. Android and Windows, a real free tier, GST billing, basic stock, reminders. Two caps on Silver decide your tier: ten e-way bills a month and three companies. Our [Vrikso vs Vyapar](/blog/vrikso-vs-vyapar) comparison covers where it stops fitting.",
         "Swipe — the strongest free plan in the category: unlimited invoices forever, with a watermark. Paid plans are flat-priced and cheap, and JET at ₹3,799 includes unlimited e-way bills, batch-and-expiry and serial tracking — features others put a tier higher. E-invoicing sits in a separate plan, and the bigger operational features (warehouses, Tally integration, API) are custom-priced.",
-        "myBillBook — Vyapar's most direct competitor, well-marketed and mobile-first. Read the plan table by feature, not headline: Plus and Pro are one user plus a CA, and both e-way bills and e-invoicing sit only in Pro Max, which is quoted 'starts at' ₹570 a month through sales. For billing with a team or regular e-way bills, the real price is the top-tier price.",
+        "myBillBook — Vyapar's most direct competitor, well-marketed and mobile-first. Read the plan table by feature, not headline: Plus and Pro are one user plus a CA, and both e-way bills and e-invoicing sit only in Pro Max, which is quoted 'starts at' ₹570 a month through sales. For billing with a team or regular e-way bills, the real price is the top-tier price. We compared it against ourselves tier by tier in [Vrikso vs myBillBook](/blog/vrikso-vs-mybillbook).",
         "Zoho Books — proper cloud accounting with billing inside it, and the best answer if you want one product for both. The free plan is genuinely useful for a very small business, and ₹749 a month is fair for what Standard does. Check two things: plan-wise invoice volume caps (their own FAQ addresses them), and that inventory depth — batch, serial numbers, warehouses — arrives only at Elite, ₹4,999 a month.",
         "Sleek Bill — the product the AI-generated rankings keep recommending, so we checked it properly. It is a real Pune-built invoicing tool with a clean free tier (10 documents a month). But the plans are 'starting at' prices, the Multi User plan caps e-way bills and e-documents at 150 a month, and at ₹7,080–₹14,160 a year it costs more than Vyapar, Swipe and myBillBook while doing less trade-specific work. Fine for a services firm sending a few invoices; the wrong shape for a shop or wholesaler.",
         "TallyPrime — the right answer when your CA runs your books, which for lakhs of businesses they do. Real double-entry accounting, the deepest GST compliance here, and since 2026 a ₹750-a-month rental so you no longer need ₹26,550 upfront. Strictly per-PC and weak away from the desk. See [Vrikso vs TallyPrime](/blog/vrikso-vs-tally).",
@@ -364,7 +426,7 @@ export const POSTS: BlogPost[] = [
         "TallyPrime — the right answer when your CA runs your books, which for a lot of wholesalers they do. Real double-entry accounting, deep GST, and since 2026 a ₹750-a-month rental so you no longer need ₹26,550 upfront to try it. Weak on field work and strictly per-PC. See [Vrikso vs TallyPrime](/blog/vrikso-vs-tally).",
         "Marg ERP — deepest on batch and expiry, the standard where pharma rules apply, dealer-sold and dealer-installed. Heavier than most wholesale counters need unless you handle medicines.",
         "BUSY — the other desktop stalwart with clear published pricing and a genuine scheme engine. Same one-PC constraint as Marg.",
-        "myBillBook — a well-marketed billing app competing directly with Vyapar at near-identical prices. The wholesale catch is tiering: Plus and Pro are one user plus a CA, and e-way bills sit only in Pro Max, quoted 'starts at' ₹570 a month through sales — so for a wholesaler the real price is the top-tier price.",
+        "myBillBook — a well-marketed billing app competing directly with Vyapar at near-identical prices. The wholesale catch is tiering: Plus and Pro are one user plus a CA, and e-way bills sit only in Pro Max, quoted 'starts at' ₹570 a month through sales — so for a wholesaler the real price is the top-tier price. The full tier-by-tier teardown is in [Vrikso vs myBillBook](/blog/vrikso-vs-mybillbook).",
         "Zoho Books — proper cloud accounting with a genuinely free single-user plan, and the best choice if you want accounting and billing in one cloud product. Two wholesale-specific checks: plan-wise invoice volume caps, and the fact that warehouses, batch and serial tracking arrive only at Elite, ₹4,999 a month.",
         "Swipe — newer cloud billing with the strongest free tier here (unlimited invoices, watermarked) and flat paid plans at ₹2,799–₹3,799 a year. JET includes unlimited e-way bills, batch-and-expiry and serials — wholesale-relevant features others put a tier higher. Warehouses and Tally integration are custom-priced.",
         "Vrikso — ours. Cloud, free plan, then ₹2,999 or ₹8,999 a year for the whole business rather than per seat, with party-wise credit limits, ageing and WhatsApp statements built in. Our [wholesale billing page](/wholesale-billing-software) shows the real screens.",
@@ -672,7 +734,7 @@ export const POSTS: BlogPost[] = [
     category: "Buyer's Guide",
     author: "Vrikso Team",
     date: "2026-11-26",
-    updated: "2026-12-10",
+    updated: "2026-12-22",
     readMins: 7,
     cover: 2,
     tags: ["Vyapar", "Vrikso", "comparison", "billing software"],
@@ -718,7 +780,7 @@ export const POSTS: BlogPost[] = [
         { q: "Can I move from Vyapar to Vrikso?", a: "Yes, free — items, parties and opening balances import from Vyapar's Excel exports, typically the same day. Most switchers run both in parallel for a week; billing continuity never breaks because the free plan covers the overlap." },
         { q: "Which is better for GST and e-way bills?", a: "Both produce GST-compliant invoices and GSTR-1 data. Differences that matter at distribution volume: Vyapar Silver's 10-per-month e-way cap (Gold removes it), and Vrikso raising the invoice automatically at delivery with the e-way details on it, rather than as a separate desk step." },
       ] },
-      { t: "p", x: "If you're comparing the whole field rather than just these two, our [guide to the best distribution software in India](/blog/best-distribution-management-software-india) covers nine options with every published price — including where both of us lose to a desktop specialist. And if the five questions above read like your week, [see a team's day on Vrikso](/distribution); the free plan is the demo. If you're a wholesaler specifically, we compare the whole category in [best wholesale billing software in India](/blog/best-wholesale-billing-software-india), and the general billing field in [best billing software in India](/blog/best-billing-software-india)." },
+      { t: "p", x: "If you're comparing the whole field rather than just these two, our [guide to the best distribution software in India](/blog/best-distribution-management-software-india) covers nine options with every published price — including where both of us lose to a desktop specialist. And if the five questions above read like your week, [see a team's day on Vrikso](/distribution); the free plan is the demo. If you're a wholesaler specifically, we compare the whole category in [best wholesale billing software in India](/blog/best-wholesale-billing-software-india), and the general billing field in [best billing software in India](/blog/best-billing-software-india). Weighing Vyapar's closest rival instead? See [Vrikso vs myBillBook](/blog/vrikso-vs-mybillbook)." },
     ],
   },
   {
